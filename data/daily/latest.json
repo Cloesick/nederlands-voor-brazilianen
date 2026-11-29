@@ -1,74 +1,30 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "word": {
-    "nl": "de boterham",
+    "nl": "de gemeente",
     "art": "de",
-    "split": "boter (manteiga) + ham (presunto)",
-    "pt": "sanduíche de pão de forma, pão com recheio",
-    "emoji": "🥪"
+    "split": "ge (junto) + meente (comunidade)",
+    "pt": "prefeitura, município",
+    "emoji": "🏛️"
   },
   "phrase": {
     "nl": [
-      {
-        "t": "Kan",
-        "r": "verb"
-      },
-      {
-        "t": "ik",
-        "r": "pron"
-      },
-      {
-        "t": "met",
-        "r": "prep"
-      },
-      {
-        "t": "de",
-        "r": "art"
-      },
-      {
-        "t": "kaart",
-        "r": "noun"
-      },
-      {
-        "t": "betalen",
-        "r": "verb"
-      },
-      {
-        "t": "?",
-        "r": "punc"
-      }
+      {"t": "Mijn", "r": "pron"},
+      {"t": "wifi", "r": "noun"},
+      {"t": "werkt", "r": "verb"},
+      {"t": "niet", "r": "neg"},
+      {"t": "meer", "r": "adv"},
+      {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {
-        "t": "Eu",
-        "r": "pron"
-      },
-      {
-        "t": "posso",
-        "r": "verb"
-      },
-      {
-        "t": "pagar",
-        "r": "verb"
-      },
-      {
-        "t": "com",
-        "r": "prep"
-      },
-      {
-        "t": "o",
-        "r": "art"
-      },
-      {
-        "t": "cartão",
-        "r": "noun"
-      },
-      {
-        "t": "?",
-        "r": "punc"
-      }
+      {"t": "Meu", "r": "pron"},
+      {"t": "wifi", "r": "noun"},
+      {"t": "não", "r": "neg"},
+      {"t": "funciona", "r": "verb"},
+      {"t": "mais", "r": "adv"},
+      {"t": ".", "r": "punc"}
     ],
-    "lit": "Posso eu com o cartão pagar?",
-    "note": "Na Flandres quase todo lugar aceita cartão, mas muitas lojas pedem 'Bancontact' (cartão de débito). Em 'betalen' o verbo vai para o final da frase. 💳"
+    "lit": "Meu wifi funciona não mais.",
+    "note": "Em Dutch 'niet meer' vem depois do verbo: 'werkt niet meer'. Útil para ligar para o suporte técnico. 📶"
   }
 }

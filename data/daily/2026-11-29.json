@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "word": {
+    "nl": "de gemeente",
+    "art": "de",
+    "split": "ge (junto) + meente (comunidade)",
+    "pt": "prefeitura, município",
+    "emoji": "🏛️"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Mijn", "r": "pron"},
+      {"t": "wifi", "r": "noun"},
+      {"t": "werkt", "r": "verb"},
+      {"t": "niet", "r": "neg"},
+      {"t": "meer", "r": "adv"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Meu", "r": "pron"},
+      {"t": "wifi", "r": "noun"},
+      {"t": "não", "r": "neg"},
+      {"t": "funciona", "r": "verb"},
+      {"t": "mais", "r": "adv"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Meu wifi funciona não mais.",
+    "note": "Em Dutch 'niet meer' vem depois do verbo: 'werkt niet meer'. Útil para ligar para o suporte técnico. 📶"
+  }
+}
