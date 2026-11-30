@@ -1,30 +1,28 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "word": {
-    "nl": "de gemeente",
+    "nl": "de vuilniszak",
     "art": "de",
-    "split": "ge (junto) + meente (comunidade)",
-    "pt": "prefeitura, município",
-    "emoji": "🏛️"
+    "split": "vuilnis (lixo) + zak (saco)",
+    "pt": "saco de lixo",
+    "emoji": "🗑️"
   },
   "phrase": {
     "nl": [
-      {"t": "Mijn", "r": "pron"},
-      {"t": "wifi", "r": "noun"},
-      {"t": "werkt", "r": "verb"},
-      {"t": "niet", "r": "neg"},
-      {"t": "meer", "r": "adv"},
+      {"t": "Ik", "r": "pron"},
+      {"t": "werk", "r": "verb"},
+      {"t": "vandaag", "r": "adv"},
+      {"t": "thuis", "r": "adv"},
       {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "Meu", "r": "pron"},
-      {"t": "wifi", "r": "noun"},
-      {"t": "não", "r": "neg"},
-      {"t": "funciona", "r": "verb"},
-      {"t": "mais", "r": "adv"},
+      {"t": "Eu", "r": "pron"},
+      {"t": "trabalho", "r": "verb"},
+      {"t": "em casa", "r": "adv"},
+      {"t": "hoje", "r": "adv"},
       {"t": ".", "r": "punc"}
     ],
-    "lit": "Meu wifi funciona não mais.",
-    "note": "Em holandês 'niet meer' vem depois do verbo: 'werkt niet meer'. Útil para ligar para o suporte técnico. 📶"
+    "lit": "Eu trabalho hoje casa.",
+    "note": "'Thuis' significa 'em casa' sem preposição. Note a ordem: tempo (vandaag) vem antes do lugar (thuis). 💻"
   }
 }

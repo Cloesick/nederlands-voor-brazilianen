@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-30",
+  "word": {
+    "nl": "de vuilniszak",
+    "art": "de",
+    "split": "vuilnis (lixo) + zak (saco)",
+    "pt": "saco de lixo",
+    "emoji": "🗑️"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Ik", "r": "pron"},
+      {"t": "werk", "r": "verb"},
+      {"t": "vandaag", "r": "adv"},
+      {"t": "thuis", "r": "adv"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Eu", "r": "pron"},
+      {"t": "trabalho", "r": "verb"},
+      {"t": "em casa", "r": "adv"},
+      {"t": "hoje", "r": "adv"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Eu trabalho hoje casa.",
+    "note": "'Thuis' significa 'em casa' sem preposição. Note a ordem: tempo (vandaag) vem antes do lugar (thuis). 💻"
+  }
+}
