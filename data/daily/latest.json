@@ -1,28 +1,30 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "word": {
-    "nl": "de vuilniszak",
-    "art": "de",
-    "split": "vuilnis (lixo) + zak (saco)",
-    "pt": "saco de lixo",
-    "emoji": "🗑️"
+    "nl": "het ontbijt",
+    "art": "het",
+    "split": "ont (fim de) + bijt (mordida)",
+    "pt": "café da manhã",
+    "emoji": "🥐"
   },
   "phrase": {
     "nl": [
       {"t": "Ik", "r": "pron"},
-      {"t": "werk", "r": "verb"},
-      {"t": "vandaag", "r": "adv"},
-      {"t": "thuis", "r": "adv"},
+      {"t": "wil", "r": "verb"},
+      {"t": "graag", "r": "adv"},
+      {"t": "een", "r": "art"},
+      {"t": "koffie", "r": "noun"},
       {"t": ".", "r": "punc"}
     ],
     "pt": [
       {"t": "Eu", "r": "pron"},
-      {"t": "trabalho", "r": "verb"},
-      {"t": "em casa", "r": "adv"},
-      {"t": "hoje", "r": "adv"},
+      {"t": "queria", "r": "verb"},
+      {"t": "com prazer", "r": "adv"},
+      {"t": "um", "r": "art"},
+      {"t": "café", "r": "noun"},
       {"t": ".", "r": "punc"}
     ],
-    "lit": "Eu trabalho hoje casa.",
-    "note": "'Thuis' significa 'em casa' sem preposição. Note a ordem: tempo (vandaag) vem antes do lugar (thuis). 💻"
+    "lit": "Eu quero com gosto um café.",
+    "note": "'Graag' suaviza o pedido: 'ik wil graag' soa educado, quase como 'eu gostaria de'. Use sempre em cafés e restaurantes. ☕"
   }
 }
