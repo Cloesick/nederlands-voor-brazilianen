@@ -1,0 +1,218 @@
+{
+  "month": "2026-12",
+  "theme": "Sinterklaas, Kerst en Nieuwjaar · Natal e Ano-Novo",
+  "emoji": "🎄",
+  "intro": "Em dezembro a Flandres se enche de luzes, com Sinterklaas no dia 6, o Natal e a virada do ano, e as famílias se reúnem no frio do inverno.",
+  "cards": [
+    {
+      "nl": "Sinterklaas",
+      "art": null,
+      "split": "Sint (santo) + Klaas (Nicolau)",
+      "pt": "São Nicolau, que traz presentes às crianças em 6 de dezembro",
+      "emoji": "🎅"
+    },
+    {
+      "nl": "de kerstboom",
+      "art": "de",
+      "split": "kerst (Natal) + boom (árvore)",
+      "pt": "árvore de Natal",
+      "emoji": "🎄"
+    },
+    {
+      "nl": "Kerstmis",
+      "art": null,
+      "split": "Christus (Cristo) + mis (missa)",
+      "pt": "Natal",
+      "emoji": "🎁"
+    },
+    {
+      "nl": "kerstavond",
+      "art": null,
+      "split": "kerst (Natal) + avond (noite)",
+      "pt": "véspera de Natal",
+      "emoji": "🌙"
+    },
+    {
+      "nl": "het cadeau",
+      "art": "het",
+      "split": "",
+      "pt": "presente",
+      "emoji": "🎁"
+    },
+    {
+      "nl": "de sneeuw",
+      "art": "de",
+      "split": "",
+      "pt": "neve",
+      "emoji": "❄️"
+    },
+    {
+      "nl": "de sneeuwman",
+      "art": "de",
+      "split": "sneeuw (neve) + man (homem)",
+      "pt": "boneco de neve",
+      "emoji": "⛄"
+    },
+    {
+      "nl": "de winter",
+      "art": "de",
+      "split": "",
+      "pt": "inverno",
+      "emoji": "🥶"
+    },
+    {
+      "nl": "de kou",
+      "art": "de",
+      "split": "",
+      "pt": "o frio",
+      "emoji": "🧊"
+    },
+    {
+      "nl": "de handschoen",
+      "art": "de",
+      "split": "hand (mão) + schoen (sapato)",
+      "pt": "luva",
+      "emoji": "🧤"
+    },
+    {
+      "nl": "de muts",
+      "art": "de",
+      "split": "",
+      "pt": "gorro",
+      "emoji": "🧢"
+    },
+    {
+      "nl": "de sjaal",
+      "art": "de",
+      "split": "",
+      "pt": "cachecol",
+      "emoji": "🧣"
+    },
+    {
+      "nl": "de kerstmarkt",
+      "art": "de",
+      "split": "kerst (Natal) + markt (mercado)",
+      "pt": "mercado de Natal",
+      "emoji": "🛍️"
+    },
+    {
+      "nl": "de kerstkaart",
+      "art": "de",
+      "split": "kerst (Natal) + kaart (cartão)",
+      "pt": "cartão de Natal",
+      "emoji": "💌"
+    },
+    {
+      "nl": "de chocolade",
+      "art": "de",
+      "split": "",
+      "pt": "chocolate",
+      "emoji": "🍫"
+    },
+    {
+      "nl": "de kaars",
+      "art": "de",
+      "split": "",
+      "pt": "vela",
+      "emoji": "🕯️"
+    },
+    {
+      "nl": "het vuurwerk",
+      "art": "het",
+      "split": "vuur (fogo) + werk (obra)",
+      "pt": "fogos de artifício",
+      "emoji": "🎆"
+    },
+    {
+      "nl": "Nieuwjaar",
+      "art": null,
+      "split": "nieuw (novo) + jaar (ano)",
+      "pt": "Ano-Novo",
+      "emoji": "🥂"
+    },
+    {
+      "nl": "oudejaarsavond",
+      "art": null,
+      "split": "oude (velho) + jaar (ano) + avond (noite)",
+      "pt": "noite de Réveillon (31 de dezembro)",
+      "emoji": "🎇"
+    },
+    {
+      "nl": "de vakantie",
+      "art": "de",
+      "split": "",
+      "pt": "férias",
+      "emoji": "🏠"
+    },
+    {
+      "nl": "de wens",
+      "art": "de",
+      "split": "",
+      "pt": "desejo, votos",
+      "emoji": "🌠"
+    },
+    {
+      "nl": "het goede voornemen",
+      "art": "het",
+      "split": "goed (bom) + voornemen (intenção)",
+      "pt": "resolução de Ano-Novo",
+      "emoji": "📝"
+    },
+    {
+      "nl": "de familie",
+      "art": "de",
+      "split": "",
+      "pt": "família",
+      "emoji": "👨‍👩‍👧‍👦"
+    },
+    {
+      "nl": "cadeaus geven",
+      "art": null,
+      "split": "cadeau (presente) + geven (dar)",
+      "pt": "dar presentes",
+      "emoji": "🤝"
+    },
+    {
+      "nl": "versieren",
+      "art": null,
+      "split": "",
+      "pt": "decorar, enfeitar",
+      "emoji": "✨"
+    },
+    {
+      "nl": "inpakken",
+      "art": null,
+      "split": "in (para dentro) + pakken (pegar)",
+      "pt": "embrulhar, empacotar",
+      "emoji": "📦"
+    },
+    {
+      "nl": "schaatsen",
+      "art": null,
+      "split": "",
+      "pt": "patinar no gelo",
+      "emoji": "⛸️"
+    },
+    {
+      "nl": "vriezen",
+      "art": null,
+      "split": "",
+      "pt": "congelar, gear",
+      "emoji": "🥶"
+    },
+    {
+      "nl": "de glühwein",
+      "art": "de",
+      "split": "",
+      "pt": "vinho quente (típico de mercados de Natal)",
+      "emoji": "🍷"
+    },
+    {
+      "nl": "de kerstman",
+      "art": "de",
+      "split": "kerst (Natal) + man (homem)",
+      "pt": "Papai Noel",
+      "emoji": "🎅"
+    }
+  ]
+}
