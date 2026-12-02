@@ -567,14 +567,18 @@ function runExercises(body, L) {
   function feedback(ok, explain, answerText) {
     const el = document.createElement('div');
     el.className = 'feedback ' + (ok ? 'ok' : 'bad');
+    el.setAttribute('role', 'status');
+    el.setAttribute('aria-live', 'polite');
     el.innerHTML = (ok ? '✅ Juist! (Certo!)' : `❌ Quase! Resposta: <b>${esc(answerText || '')}</b>`) +
       (explain ? `<small>💡 ${esc(explain)}</small>` : '');
     body.querySelector('.exwrap').appendChild(el);
     const nav = document.createElement('div');
     nav.className = 'ex-nav';
     nav.innerHTML = `<button class="btn primary">Continuar →</button>`;
-    nav.querySelector('button').addEventListener('click', next);
+    const contBtn = nav.querySelector('button');
+    contBtn.addEventListener('click', next);
     body.querySelector('.exwrap').appendChild(nav);
+    contBtn.focus({ preventScroll: false }); // Enter/Space continues
     if (ok) { score += firstTry ? 1 : 0.5; addXP(firstTry ? 10 : 4); }
   }
   function lock() { body.querySelectorAll('.opt,.chip,.fill-input,#chk').forEach(x => x.disabled = true); }
