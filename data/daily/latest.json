@@ -1,30 +1,34 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "word": {
-    "nl": "het ontbijt",
+    "nl": "het stopcontact",
     "art": "het",
-    "split": "ont (fim de) + bijt (mordida)",
-    "pt": "café da manhã",
-    "emoji": "🥐"
+    "split": "stop (plugue, tampa) + contact (contato)",
+    "pt": "tomada",
+    "emoji": "🔌"
   },
   "phrase": {
     "nl": [
-      {"t": "Ik", "r": "pron"},
-      {"t": "wil", "r": "verb"},
-      {"t": "graag", "r": "adv"},
-      {"t": "een", "r": "art"},
-      {"t": "koffie", "r": "noun"},
-      {"t": ".", "r": "punc"}
+      {"t": "Weet", "r": "verb"},
+      {"t": "je", "r": "pron"},
+      {"t": "waar", "r": "qw"},
+      {"t": "de", "r": "art"},
+      {"t": "dichtstbijzijnde", "r": "adj"},
+      {"t": "supermarkt", "r": "noun"},
+      {"t": "is", "r": "verb"},
+      {"t": "?", "r": "punc"}
     ],
     "pt": [
-      {"t": "Eu", "r": "pron"},
-      {"t": "queria", "r": "verb"},
-      {"t": "com prazer", "r": "adv"},
-      {"t": "um", "r": "art"},
-      {"t": "café", "r": "noun"},
-      {"t": ".", "r": "punc"}
+      {"t": "Sabe", "r": "verb"},
+      {"t": "você", "r": "pron"},
+      {"t": "onde", "r": "qw"},
+      {"t": "o", "r": "art"},
+      {"t": "mais próximo", "r": "adj"},
+      {"t": "supermercado", "r": "noun"},
+      {"t": "fica", "r": "verb"},
+      {"t": "?", "r": "punc"}
     ],
-    "lit": "Eu quero com gosto um café.",
-    "note": "'Graag' suaviza o pedido: 'ik wil graag' soa educado, quase como 'eu gostaria de'. Use sempre em cafés e restaurantes. ☕"
+    "lit": "Sabe você onde o mais próximo supermercado fica?",
+    "note": "Depois de 'waar', 'of', 'omdat' etc. o verbo vai para o fim da oração: 'waar de supermarkt IS'. Em Flandres 'je' é bem comum no dia a dia; com desconhecidos mais velhos use 'weet u'. 🛒"
   }
 }

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "word": {
+    "nl": "het stopcontact",
+    "art": "het",
+    "split": "stop (plugue, tampa) + contact (contato)",
+    "pt": "tomada",
+    "emoji": "🔌"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Weet", "r": "verb"},
+      {"t": "je", "r": "pron"},
+      {"t": "waar", "r": "qw"},
+      {"t": "de", "r": "art"},
+      {"t": "dichtstbijzijnde", "r": "adj"},
+      {"t": "supermarkt", "r": "noun"},
+      {"t": "is", "r": "verb"},
+      {"t": "?", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Sabe", "r": "verb"},
+      {"t": "você", "r": "pron"},
+      {"t": "onde", "r": "qw"},
+      {"t": "o", "r": "art"},
+      {"t": "mais próximo", "r": "adj"},
+      {"t": "supermercado", "r": "noun"},
+      {"t": "fica", "r": "verb"},
+      {"t": "?", "r": "punc"}
+    ],
+    "lit": "Sabe você onde o mais próximo supermercado fica?",
+    "note": "Depois de 'waar', 'of', 'omdat' etc. o verbo vai para o fim da oração: 'waar de supermarkt IS'. Em Flandres 'je' é bem comum no dia a dia; com desconhecidos mais velhos use 'weet u'. 🛒"
+  }
+}
