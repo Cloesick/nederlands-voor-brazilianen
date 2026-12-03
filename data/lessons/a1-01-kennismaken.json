@@ -130,8 +130,8 @@
     {
       "type": "mc",
       "q": "A vizinha Els fala rápido demais. Qual frase salva-vidas você usa? 🆘",
-      "options": ["Tot ziens!", "Kan u dat herhalen, alstublieft?", "Ik heb een dochter.", "Welkom in de straat!"],
-      "answer": 1,
+      "options": ["Tot ziens en een fijne avond nog!", "Ik heb een dochter en een zoon.", "Kan u dat herhalen, alstublieft?", "Welkom in de straat van Els!"],
+      "answer": 2,
       "explain": "Kan u dat herhalen, alstublieft? = Pode repetir, por favor? As outras são despedida, informação de família e boas-vindas: educadas, mas não salvam a conversa."
     },
     {

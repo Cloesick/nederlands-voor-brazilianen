@@ -115,7 +115,7 @@
     {
       "type": "mc",
       "q": "Como se pronuncia o G de \"goed\" na Flandres? 🗣️",
-      "options": ["Como o g de \"gato\"", "Como o j de \"janela\"", "Como o rr carioca de \"carro\", em versão suave", "Fica mudo"],
+      "options": ["Como o g de \"gato\", sempre bem duro e da garganta", "Como o j de \"janela\"", "Como o rr carioca de \"carro\", em versão suave", "Fica mudo"],
       "answer": 2,
       "explain": "O g/ch neerlandês é o som de garganta, quase igual ao rr carioca. Na Flandres usa-se a \"zachte g\", mais leve que na Holanda. Goed soa \"rrut\"."
     },
@@ -136,8 +136,8 @@
     {
       "type": "mc",
       "q": "Qual par de letras tem exatamente o MESMO som? 👂",
-      "options": ["oe e eu", "ij e ei", "u e ui", "aa e a"],
-      "answer": 1,
+      "options": ["oe e oei", "uu e ui", "ij e ei", "aa e ee"],
+      "answer": 2,
       "explain": "ij e ei soam ambos como o \"ei\" de lei: wijn e trein rimam! Só a escrita muda. Os outros pares são sons diferentes."
     },
     {
@@ -150,7 +150,7 @@
     {
       "type": "mc",
       "q": "Como um brasileiro deve ler \"straat\" (rua)? 🚧",
-      "options": ["\"es-traat\", com e de apoio", "\"xtraat\", com som de x", "\"s-traat\", começando direto no s", "\"strát\", com a curto"],
+      "options": ["\"es-traat\", com um e de apoio antes do s", "\"xtraat\", com som de x no início da palavra", "\"s-traat\", começando direto no s", "\"strát\", com a curto e acento no fim"],
       "answer": 2,
       "explain": "Armadilha número 1: nada de \"e\" antes do s! E aa dobrado = a longo. O reflexo de dizer \"estraat\" entrega o sotaque brasileiro na hora."
     },
@@ -171,8 +171,8 @@
     {
       "type": "listen",
       "nl": "De wijn is niet duur.",
-      "options": ["O trem não é caro.", "O vinho não é caro.", "O vinho não é bom."],
-      "answer": 1,
+      "options": ["O trem de Antuérpia não é caro.", "O vinho não é bom.", "O vinho não é caro."],
+      "answer": 2,
       "explain": "wijn = vinho, com ij de lei. duur = caro, com uu: diga \"i\" com bico de u. trein seria trem, mas você ouviu wijn."
     },
     {
@@ -196,7 +196,7 @@
     {
       "type": "listen",
       "nl": "Vier euro vijftig, alstublieft.",
-      "options": ["Quatro euros e quinze, por favor.", "Cinco euros e quarenta, por favor.", "Quatro euros e cinquenta, por favor."],
+      "options": ["Quatro euros e quinze centavos, por favor.", "Cinco euros e quarenta centavos, por favor.", "Quatro euros e cinquenta, por favor."],
       "answer": 2,
       "explain": "vier = 4 e vijftig = 50 (centavos, aqui). vijftien seria 15. O ij soa \"ei\" de lei: \"FEIF-terr\"."
     },

@@ -138,15 +138,15 @@
     {
       "type": "mc",
       "q": "Qual é o plural de 'kind' (criança)? 👶",
-      "options": ["kinds", "kinderen", "kinden", "kindjes"],
-      "answer": 1,
+      "options": ["kinds", "kindertjes", "kinderen", "kinden"],
+      "answer": 2,
       "explain": "kind tem plural irregular em -eren: de kinderen. E lembre: todo plural leva de, mesmo que o singular seja het kind."
     },
     {
       "type": "listen",
       "nl": "Een tas koffie, alstublieft.",
-      "options": ["Uma sacola de café, por favor.", "Uma xícara de café, por favor.", "Um copo de chá, por favor."],
-      "answer": 1,
+      "options": ["Uma sacola de café com leite, por favor.", "Um copo de chá, por favor.", "Uma xícara de café, por favor."],
+      "answer": 2,
       "explain": "Na Flandres, tas = xícara (na Holanda seria kopje). Tas também significa bolsa, mas no café o contexto decide. ☕"
     },
     {
