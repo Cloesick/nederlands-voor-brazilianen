@@ -134,15 +134,15 @@
     {
       "type": "listen",
       "nl": "De afspraak is om half acht.",
-      "options": ["O compromisso é às 8:30", "O compromisso é às 7:30", "O compromisso é às 8:00"],
-      "answer": 1,
+      "options": ["O compromisso é às 8:30 em ponto", "O compromisso é às 8:00 em ponto", "O compromisso é às 7:30"],
+      "answer": 2,
       "explain": "half acht = metade do caminho até as OITO = 7:30. Errar isso é perder a consulta! ⚠️"
     },
     {
       "type": "listen",
       "nl": "Dat kost vijfennegentig euro.",
-      "options": ["Custa 59 euros", "Custa 65 euros", "Custa 95 euros", "Custa 90 euros"],
-      "answer": 2,
+      "options": ["Custa 95 euros", "Custa 59 euros no total", "Custa 65 euros", "Custa 90 euros"],
+      "answer": 0,
       "explain": "vijf (5) + en + negentig (90) = \"cinco-e-noventa\" = 95. Anote a dezena por último!"
     },
     {
@@ -196,14 +196,14 @@
     {
       "type": "listen",
       "nl": "De winkel is open van negen tot half zes.",
-      "options": ["A loja abre das 9:00 às 18:30", "A loja abre das 9:00 às 17:30", "A loja abre das 9:00 às 6:30"],
-      "answer": 1,
+      "options": ["A loja abre das 9:00 às 18:30, sem pausa", "A loja abre das 9:00 às 6:30 da manhã", "A loja abre das 9:00 às 17:30"],
+      "answer": 2,
       "explain": "van... tot = de... até. E half zes = metade do caminho até as SEIS = 17:30. Horário belga clássico de comércio. 🛍️"
     },
     {
       "type": "mc",
       "q": "Você vê \"€ 1.500,50\" num contrato belga. Quanto é? 💶",
-      "options": ["um euro e cinquenta", "cento e cinquenta mil euros", "mil e quinhentos euros e cinquenta cents", "quinze mil euros"],
+      "options": ["um euro e cinquenta cents, no total", "cento e cinquenta mil euros e cinquenta cents", "mil e quinhentos euros e cinquenta cents", "quinze mil euros e cinquenta cents"],
       "answer": 2,
       "explain": "Na Bélgica o ponto separa milhares e a vírgula separa os centavos, igual ao Brasil. Em sites em inglês é o contrário: confira sempre!"
     },

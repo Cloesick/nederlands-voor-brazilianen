@@ -110,15 +110,15 @@
     {
       "type": "mc",
       "q": "Qual é a estrutura básica pra descrever o tempo em neerlandês? 🌦️",
-      "options": ["Weer is het...", "Het is + adjetivo", "Ik ben + adjetivo", "Er is weer"],
-      "answer": 1,
+      "options": ["Weer is het + adjetivo", "Ik ben + adjetivo do tempo", "Er is weer + adjetivo", "Het is + adjetivo"],
+      "answer": 3,
       "explain": "Het is + adjetivo é o molde fixo: Het is koud, Het is zonnig, Het is guur. O \"het\" é sujeito fantasma obrigatório."
     },
     {
       "type": "mc",
       "q": "O que significa \"guur\"? 🌬️",
-      "options": ["Ensolarado", "Quente", "Frio e ventoso, tempo desagradável", "Levemente nublado"],
-      "answer": 2,
+      "options": ["Ensolarado e agradável, bom para ir à praia", "Frio e ventoso, tempo desagradável", "Quente, com mais de trinta graus", "Levemente nublado, mas sem vento"],
+      "answer": 1,
       "explain": "guur descreve aquele tempo tipicamente flamengo: frio, ventoso e cinza. Não tem tradução direta, é só \"tempo horrível\"."
     },
     {
@@ -179,15 +179,15 @@
     {
       "type": "mc",
       "q": "No diálogo do ponto de ônibus, a vizinha diz \"en het waait ook nog hard.\" O que ela quis dizer? 💨",
-      "options": ["E também está ventando forte", "E também está chovendo forte", "E também está nevando forte"],
-      "answer": 0,
+      "options": ["E também está chovendo muito forte", "E também está nevando forte", "E também está ventando forte"],
+      "answer": 2,
       "explain": "waaien = ventar. \"ook nog\" reforça \"e além disso ainda\": e além de guur, ainda está ventando forte."
     },
     {
       "type": "listen",
       "nl": "De hemel is helemaal bewolkt vandaag, geen zonnetje te zien.",
-      "options": ["O céu está totalmente limpo hoje, sol à vista", "O céu está totalmente nublado hoje, nenhum sol à vista", "Vai nevar hoje, sem sol"],
-      "answer": 1,
+      "options": ["O céu está totalmente nublado hoje, nenhum sol à vista", "O céu está totalmente limpo hoje, com sol à vista o dia todo", "Vai nevar hoje, sem sol à vista em toda a região"],
+      "answer": 0,
       "explain": "helemaal bewolkt = totalmente nublado; geen zonnetje te zien = nenhum solzinho à vista. hemel = céu."
     }
   ]
