@@ -1,34 +1,31 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "word": {
-    "nl": "het stopcontact",
-    "art": "het",
-    "split": "stop (plugue, tampa) + contact (contato)",
-    "pt": "tomada",
-    "emoji": "🔌"
+    "nl": "de fietsenstalling",
+    "art": "de",
+    "split": "fietsen (bicicletas) + stalling (guarda, abrigo)",
+    "pt": "bicicletário",
+    "emoji": "🚲"
   },
   "phrase": {
     "nl": [
-      {"t": "Weet", "r": "verb"},
-      {"t": "je", "r": "pron"},
-      {"t": "waar", "r": "qw"},
+      {"t": "Het", "r": "pron"},
+      {"t": "regent", "r": "verb"},
+      {"t": "al", "r": "adv"},
       {"t": "de", "r": "art"},
-      {"t": "dichtstbijzijnde", "r": "adj"},
-      {"t": "supermarkt", "r": "noun"},
-      {"t": "is", "r": "verb"},
-      {"t": "?", "r": "punc"}
+      {"t": "hele", "r": "adj"},
+      {"t": "dag", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "Sabe", "r": "verb"},
-      {"t": "você", "r": "pron"},
-      {"t": "onde", "r": "qw"},
+      {"t": "Está", "r": "verb"},
+      {"t": "chovendo", "r": "verb"},
       {"t": "o", "r": "art"},
-      {"t": "mais próximo", "r": "adj"},
-      {"t": "supermercado", "r": "noun"},
-      {"t": "fica", "r": "verb"},
-      {"t": "?", "r": "punc"}
+      {"t": "dia", "r": "noun"},
+      {"t": "todo", "r": "adj"},
+      {"t": ".", "r": "punc"}
     ],
-    "lit": "Sabe você onde o mais próximo supermercado fica?",
-    "note": "Depois de 'waar', 'of', 'omdat' etc. o verbo vai para o fim da oração: 'waar de supermarkt IS'. Em Flandres 'je' é bem comum no dia a dia; com desconhecidos mais velhos use 'weet u'. 🛒"
+    "lit": "Isso chove já o dia inteiro.",
+    "note": "O 'het' em 'het regent' é um sujeito vazio, igual ao 'it' do inglês. O português simplesmente não usa sujeito aqui. O tempo na Bélgica dá muito assunto, então esta frase vai ser útil! 🌧️"
   }
 }
