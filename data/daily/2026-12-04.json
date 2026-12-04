@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "word": {
+    "nl": "het perron",
+    "art": "het",
+    "split": "perron (plataforma de embarque)",
+    "pt": "plataforma da estação de trem",
+    "emoji": "🚉"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Ik", "r": "pron"},
+      {"t": "heb", "r": "verb"},
+      {"t": "er", "r": "pron"},
+      {"t": "zin", "r": "noun"},
+      {"t": "in", "r": "prep"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Estou", "r": "verb"},
+      {"t": "com", "r": "prep"},
+      {"t": "vontade", "r": "noun"},
+      {"t": "disso", "r": "pron"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Eu tenho lá vontade em.",
+    "note": "Expressão muito usada para dizer que você está animado com algo, como um passeio ou uma festa. O 'er' se refere ao assunto e 'in' vai no final da frase. Ex.: 'Ik heb zin in friet!' 🍟"
+  }
+}
