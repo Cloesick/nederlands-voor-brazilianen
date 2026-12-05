@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "word": {
+    "nl": "de handschoen",
+    "art": "de",
+    "split": "hand (mão) + schoen (sapato)",
+    "pt": "luva",
+    "emoji": "🧤"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "mijn",
+        "r": "pron"
+      },
+      {
+        "t": "sleutels",
+        "r": "noun"
+      },
+      {
+        "t": "vergeten",
+        "r": "verb"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "esqueci",
+        "r": "verb"
+      },
+      {
+        "t": "minhas",
+        "r": "pron"
+      },
+      {
+        "t": "chaves",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu sou minhas chaves esquecido.",
+    "note": "No passado, o holandês usa um verbo auxiliar (aqui 'ben') + particípio. O particípio 'vergeten' vai no fim da frase. Útil quando você fica trancado para fora de casa! 🔑"
+  }
+}
