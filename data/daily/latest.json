@@ -1,62 +1,74 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "word": {
-    "nl": "de handschoen",
+    "nl": "de postzegel",
     "art": "de",
-    "split": "hand (mão) + schoen (sapato)",
-    "pt": "luva",
-    "emoji": "🧤"
+    "split": "post (correio) + zegel (selo)",
+    "pt": "selo postal",
+    "emoji": "✉️"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Ik",
-        "r": "pron"
-      },
-      {
-        "t": "ben",
+        "t": "Kun",
         "r": "verb"
       },
       {
-        "t": "mijn",
+        "t": "je",
         "r": "pron"
       },
       {
-        "t": "sleutels",
-        "r": "noun"
+        "t": "dat",
+        "r": "pron"
       },
       {
-        "t": "vergeten",
+        "t": "herhalen",
         "r": "verb"
       },
       {
-        "t": ".",
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "alsjeblieft",
+        "r": "adv"
+      },
+      {
+        "t": "?",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Eu",
+        "t": "Você",
         "r": "pron"
       },
       {
-        "t": "esqueci",
+        "t": "pode",
         "r": "verb"
       },
       {
-        "t": "minhas",
+        "t": "isso",
         "r": "pron"
       },
       {
-        "t": "chaves",
-        "r": "noun"
+        "t": "repetir",
+        "r": "verb"
       },
       {
-        "t": ".",
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "por favor",
+        "r": "adv"
+      },
+      {
+        "t": "?",
         "r": "punc"
       }
     ],
-    "lit": "Eu sou minhas chaves esquecido.",
-    "note": "No passado, o holandês usa um verbo auxiliar (aqui 'ben') + particípio. O particípio 'vergeten' vai no fim da frase. Útil quando você fica trancado para fora de casa! 🔑"
+    "lit": "Pode você isso repetir, por favor?",
+    "note": "Na pergunta com 'kun', o verbo vem primeiro e o sujeito 'je' logo depois. O infinitivo 'herhalen' vai para o fim da frase. Com desconhecidos ou em tom formal, troque 'je' por 'u' e 'alsjeblieft' por 'alstublieft'. 🗣️"
   }
 }
