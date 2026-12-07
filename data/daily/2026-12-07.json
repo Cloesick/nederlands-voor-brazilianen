@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-07",
+  "word": {
+    "nl": "het frietkot",
+    "art": "het",
+    "split": "friet (batata frita) + kot (barraca, casinha)",
+    "pt": "barraca de batata frita",
+    "emoji": "🍟"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "van",
+        "r": "prep"
+      },
+      {
+        "t": "plan",
+        "r": "noun"
+      },
+      {
+        "t": "om",
+        "r": "conj"
+      },
+      {
+        "t": "volgend",
+        "r": "adj"
+      },
+      {
+        "t": "weekend",
+        "r": "noun"
+      },
+      {
+        "t": "naar",
+        "r": "prep"
+      },
+      {
+        "t": "Gent",
+        "r": "noun"
+      },
+      {
+        "t": "te",
+        "r": "x"
+      },
+      {
+        "t": "gaan",
+        "r": "verb"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "pretendo",
+        "r": "verb"
+      },
+      {
+        "t": "ir",
+        "r": "verb"
+      },
+      {
+        "t": "para",
+        "r": "prep"
+      },
+      {
+        "t": "Gent",
+        "r": "noun"
+      },
+      {
+        "t": "no",
+        "r": "prep"
+      },
+      {
+        "t": "próximo",
+        "r": "adj"
+      },
+      {
+        "t": "fim de semana",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu estou de plano para próximo fim de semana para Gent a ir.",
+    "note": "'van plan zijn om ... te + infinitivo' expressa intenção. O infinitivo 'gaan' vai para o fim da frase, precedido de 'te'. 📅"
+  }
+}

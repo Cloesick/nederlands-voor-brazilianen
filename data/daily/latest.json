@@ -1,74 +1,102 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "word": {
-    "nl": "de postzegel",
-    "art": "de",
-    "split": "post (correio) + zegel (selo)",
-    "pt": "selo postal",
-    "emoji": "✉️"
+    "nl": "het frietkot",
+    "art": "het",
+    "split": "friet (batata frita) + kot (barraca, casinha)",
+    "pt": "barraca de batata frita",
+    "emoji": "🍟"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Kun",
-        "r": "verb"
-      },
-      {
-        "t": "je",
+        "t": "Ik",
         "r": "pron"
       },
       {
-        "t": "dat",
-        "r": "pron"
-      },
-      {
-        "t": "herhalen",
+        "t": "ben",
         "r": "verb"
       },
       {
-        "t": ",",
-        "r": "punc"
+        "t": "van",
+        "r": "prep"
       },
       {
-        "t": "alsjeblieft",
-        "r": "adv"
+        "t": "plan",
+        "r": "noun"
       },
       {
-        "t": "?",
+        "t": "om",
+        "r": "conj"
+      },
+      {
+        "t": "volgend",
+        "r": "adj"
+      },
+      {
+        "t": "weekend",
+        "r": "noun"
+      },
+      {
+        "t": "naar",
+        "r": "prep"
+      },
+      {
+        "t": "Gent",
+        "r": "noun"
+      },
+      {
+        "t": "te",
+        "r": "x"
+      },
+      {
+        "t": "gaan",
+        "r": "verb"
+      },
+      {
+        "t": ".",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Você",
+        "t": "Eu",
         "r": "pron"
       },
       {
-        "t": "pode",
+        "t": "pretendo",
         "r": "verb"
       },
       {
-        "t": "isso",
-        "r": "pron"
-      },
-      {
-        "t": "repetir",
+        "t": "ir",
         "r": "verb"
       },
       {
-        "t": ",",
-        "r": "punc"
+        "t": "para",
+        "r": "prep"
       },
       {
-        "t": "por favor",
-        "r": "adv"
+        "t": "Gent",
+        "r": "noun"
       },
       {
-        "t": "?",
+        "t": "no",
+        "r": "prep"
+      },
+      {
+        "t": "próximo",
+        "r": "adj"
+      },
+      {
+        "t": "fim de semana",
+        "r": "noun"
+      },
+      {
+        "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Pode você isso repetir, por favor?",
-    "note": "Na pergunta com 'kun', o verbo vem primeiro e o sujeito 'je' logo depois. O infinitivo 'herhalen' vai para o fim da frase. Com desconhecidos ou em tom formal, troque 'je' por 'u' e 'alsjeblieft' por 'alstublieft'. 🗣️"
+    "lit": "Eu estou de plano para próximo fim de semana para Gent a ir.",
+    "note": "'van plan zijn om ... te + infinitivo' expressa intenção. O infinitivo 'gaan' vai para o fim da frase, precedido de 'te'. 📅"
   }
 }
