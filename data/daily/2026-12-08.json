@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-08",
+  "word": {
+    "nl": "de kassabon",
+    "art": "de",
+    "split": "kassa (caixa) + bon (comprovante)",
+    "pt": "recibo de compra, cupom do caixa",
+    "emoji": "🧾"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Mag",
+        "r": "verb"
+      },
+      {
+        "t": "ik",
+        "r": "pron"
+      },
+      {
+        "t": "de",
+        "r": "art"
+      },
+      {
+        "t": "rekening",
+        "r": "noun"
+      },
+      {
+        "t": "vragen",
+        "r": "verb"
+      },
+      {
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "alsjeblieft",
+        "r": "adv"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Posso",
+        "r": "verb"
+      },
+      {
+        "t": "pedir",
+        "r": "verb"
+      },
+      {
+        "t": "a",
+        "r": "art"
+      },
+      {
+        "t": "conta",
+        "r": "noun"
+      },
+      {
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "por favor",
+        "r": "adv"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "lit": "Posso eu a conta pedir, por favor?",
+    "note": "'Mag ik ...?' é a forma educada de pedir algo. O verbo 'vragen' vai para o fim da frase. Em restaurantes flamengos, 'de rekening' é a conta. 🍽️"
+  }
+}

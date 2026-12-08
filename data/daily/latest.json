@@ -1,102 +1,78 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "word": {
-    "nl": "het frietkot",
-    "art": "het",
-    "split": "friet (batata frita) + kot (barraca, casinha)",
-    "pt": "barraca de batata frita",
-    "emoji": "🍟"
+    "nl": "de kassabon",
+    "art": "de",
+    "split": "kassa (caixa) + bon (comprovante)",
+    "pt": "recibo de compra, cupom do caixa",
+    "emoji": "🧾"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Ik",
+        "t": "Mag",
+        "r": "verb"
+      },
+      {
+        "t": "ik",
         "r": "pron"
       },
       {
-        "t": "ben",
+        "t": "de",
+        "r": "art"
+      },
+      {
+        "t": "rekening",
+        "r": "noun"
+      },
+      {
+        "t": "vragen",
         "r": "verb"
       },
       {
-        "t": "van",
-        "r": "prep"
+        "t": ",",
+        "r": "punc"
       },
       {
-        "t": "plan",
-        "r": "noun"
+        "t": "alsjeblieft",
+        "r": "adv"
       },
       {
-        "t": "om",
-        "r": "conj"
-      },
-      {
-        "t": "volgend",
-        "r": "adj"
-      },
-      {
-        "t": "weekend",
-        "r": "noun"
-      },
-      {
-        "t": "naar",
-        "r": "prep"
-      },
-      {
-        "t": "Gent",
-        "r": "noun"
-      },
-      {
-        "t": "te",
-        "r": "x"
-      },
-      {
-        "t": "gaan",
-        "r": "verb"
-      },
-      {
-        "t": ".",
+        "t": "?",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Eu",
-        "r": "pron"
-      },
-      {
-        "t": "pretendo",
+        "t": "Posso",
         "r": "verb"
       },
       {
-        "t": "ir",
+        "t": "pedir",
         "r": "verb"
       },
       {
-        "t": "para",
-        "r": "prep"
+        "t": "a",
+        "r": "art"
       },
       {
-        "t": "Gent",
+        "t": "conta",
         "r": "noun"
       },
       {
-        "t": "no",
-        "r": "prep"
+        "t": ",",
+        "r": "punc"
       },
       {
-        "t": "próximo",
-        "r": "adj"
+        "t": "por favor",
+        "r": "adv"
       },
       {
-        "t": "fim de semana",
-        "r": "noun"
-      },
-      {
-        "t": ".",
+        "t": "?",
         "r": "punc"
       }
     ],
-    "lit": "Eu estou de plano para próximo fim de semana para Gent a ir.",
-    "note": "'van plan zijn om ... te + infinitivo' expressa intenção. O infinitivo 'gaan' vai para o fim da frase, precedido de 'te'. 📅"
+    "lit": "Posso eu a conta pedir, por favor?",
+    "note": "'Mag ik ...?' é a forma educada de pedir algo. O verbo 'vragen' vai para o fim da frase. Em restaurantes flamengos, 'de rekening' é a conta. 🍽️"
   }
 }
