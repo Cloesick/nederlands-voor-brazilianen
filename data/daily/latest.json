@@ -1,78 +1,29 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "word": {
-    "nl": "de kassabon",
+    "nl": "de paraplu",
     "art": "de",
-    "split": "kassa (caixa) + bon (comprovante)",
-    "pt": "recibo de compra, cupom do caixa",
-    "emoji": "🧾"
+    "split": "para (contra) + plu (chuva, do francês pluie)",
+    "pt": "guarda-chuva",
+    "emoji": "☂️"
   },
   "phrase": {
     "nl": [
-      {
-        "t": "Mag",
-        "r": "verb"
-      },
-      {
-        "t": "ik",
-        "r": "pron"
-      },
-      {
-        "t": "de",
-        "r": "art"
-      },
-      {
-        "t": "rekening",
-        "r": "noun"
-      },
-      {
-        "t": "vragen",
-        "r": "verb"
-      },
-      {
-        "t": ",",
-        "r": "punc"
-      },
-      {
-        "t": "alsjeblieft",
-        "r": "adv"
-      },
-      {
-        "t": "?",
-        "r": "punc"
-      }
+      {"t": "Ik", "r": "pron"},
+      {"t": "heb", "r": "verb"},
+      {"t": "mijn", "r": "pron"},
+      {"t": "bus", "r": "noun"},
+      {"t": "gemist", "r": "verb"},
+      {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {
-        "t": "Posso",
-        "r": "verb"
-      },
-      {
-        "t": "pedir",
-        "r": "verb"
-      },
-      {
-        "t": "a",
-        "r": "art"
-      },
-      {
-        "t": "conta",
-        "r": "noun"
-      },
-      {
-        "t": ",",
-        "r": "punc"
-      },
-      {
-        "t": "por favor",
-        "r": "adv"
-      },
-      {
-        "t": "?",
-        "r": "punc"
-      }
+      {"t": "Eu", "r": "pron"},
+      {"t": "perdi", "r": "verb"},
+      {"t": "meu", "r": "pron"},
+      {"t": "ônibus", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
-    "lit": "Posso eu a conta pedir, por favor?",
-    "note": "'Mag ik ...?' é a forma educada de pedir algo. O verbo 'vragen' vai para o fim da frase. Em restaurantes flamengos, 'de rekening' é a conta. 🍽️"
+    "lit": "Eu tenho meu ônibus perdido.",
+    "note": "No passado composto, 'hebben' fica na 2ª posição e o particípio ('gemist') vai para o fim da frase. Em português usamos só 'perdi'. 🚌"
   }
 }
