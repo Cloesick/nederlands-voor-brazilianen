@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "word": {
+    "nl": "de wasmachine",
+    "art": "de",
+    "split": "was (roupa suja, lavagem) + machine (máquina)",
+    "pt": "máquina de lavar roupa",
+    "emoji": "🧺"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Hoe", "r": "qw"},
+      {"t": "laat", "r": "adv"},
+      {"t": "begint", "r": "verb"},
+      {"t": "de", "r": "art"},
+      {"t": "vergadering", "r": "noun"},
+      {"t": "?", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "A que", "r": "qw"},
+      {"t": "horas", "r": "adv"},
+      {"t": "começa", "r": "verb"},
+      {"t": "a", "r": "art"},
+      {"t": "reunião", "r": "noun"},
+      {"t": "?", "r": "punc"}
+    ],
+    "lit": "Quão tarde começa a reunião?",
+    "note": "Para perguntar a hora de um evento, os holandeses dizem 'Hoe laat...?' (literalmente 'quão tarde'). Muito comum no trabalho na Bélgica. 🕘"
+  }
+}
