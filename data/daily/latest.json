@@ -1,30 +1,34 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "word": {
-    "nl": "de wasmachine",
+    "nl": "de buurman",
     "art": "de",
-    "split": "was (roupa suja, lavagem) + machine (máquina)",
-    "pt": "máquina de lavar roupa",
-    "emoji": "🧺"
+    "split": "buur (vizinho) + man (homem)",
+    "pt": "vizinho (homem)",
+    "emoji": "🏘️"
   },
   "phrase": {
     "nl": [
-      {"t": "Hoe", "r": "qw"},
-      {"t": "laat", "r": "adv"},
-      {"t": "begint", "r": "verb"},
-      {"t": "de", "r": "art"},
-      {"t": "vergadering", "r": "noun"},
-      {"t": "?", "r": "punc"}
+      {"t": "Ik", "r": "pron"},
+      {"t": "woon", "r": "verb"},
+      {"t": "sinds", "r": "prep"},
+      {"t": "twee", "r": "num"},
+      {"t": "jaar", "r": "noun"},
+      {"t": "in", "r": "prep"},
+      {"t": "Leuven", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "A que", "r": "qw"},
-      {"t": "horas", "r": "adv"},
-      {"t": "começa", "r": "verb"},
-      {"t": "a", "r": "art"},
-      {"t": "reunião", "r": "noun"},
-      {"t": "?", "r": "punc"}
+      {"t": "Eu", "r": "pron"},
+      {"t": "moro", "r": "verb"},
+      {"t": "há", "r": "prep"},
+      {"t": "dois", "r": "num"},
+      {"t": "anos", "r": "noun"},
+      {"t": "em", "r": "prep"},
+      {"t": "Leuven", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
-    "lit": "Quão tarde começa a reunião?",
-    "note": "Para perguntar a hora de um evento, os holandeses dizem 'Hoe laat...?' (literalmente 'quão tarde'). Muito comum no trabalho na Bélgica. 🕘"
+    "lit": "Eu moro desde dois anos em Leuven.",
+    "note": "Em holandês usa-se o presente com 'sinds' para algo que começou no passado e continua: 'Ik woon sinds twee jaar...' (não se diz 'eu moro' no passado). Útil para se apresentar aos vizinhos. 🏡"
   }
 }
