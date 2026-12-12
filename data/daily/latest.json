@@ -1,34 +1,32 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "word": {
-    "nl": "de buurman",
-    "art": "de",
-    "split": "buur (vizinho) + man (homem)",
-    "pt": "vizinho (homem)",
-    "emoji": "🏘️"
+    "nl": "het containerpark",
+    "art": "het",
+    "split": "container (caçamba) + park (parque)",
+    "pt": "ecoponto (centro municipal de reciclagem)",
+    "emoji": "♻️"
   },
   "phrase": {
     "nl": [
       {"t": "Ik", "r": "pron"},
-      {"t": "woon", "r": "verb"},
-      {"t": "sinds", "r": "prep"},
-      {"t": "twee", "r": "num"},
-      {"t": "jaar", "r": "noun"},
-      {"t": "in", "r": "prep"},
-      {"t": "Leuven", "r": "noun"},
+      {"t": "ben", "r": "verb"},
+      {"t": "gisteren", "r": "adv"},
+      {"t": "naar", "r": "prep"},
+      {"t": "de", "r": "art"},
+      {"t": "dokter", "r": "noun"},
+      {"t": "geweest", "r": "verb"},
       {"t": ".", "r": "punc"}
     ],
     "pt": [
       {"t": "Eu", "r": "pron"},
-      {"t": "moro", "r": "verb"},
-      {"t": "há", "r": "prep"},
-      {"t": "dois", "r": "num"},
-      {"t": "anos", "r": "noun"},
-      {"t": "em", "r": "prep"},
-      {"t": "Leuven", "r": "noun"},
+      {"t": "fui", "r": "verb"},
+      {"t": "ontem", "r": "adv"},
+      {"t": "ao", "r": "prep"},
+      {"t": "médico", "r": "noun"},
       {"t": ".", "r": "punc"}
     ],
-    "lit": "Eu moro desde dois anos em Leuven.",
-    "note": "Em holandês usa-se o presente com 'sinds' para algo que começou no passado e continua: 'Ik woon sinds twee jaar...' (não se diz 'eu moro' no passado). Útil para se apresentar aos vizinhos. 🏡"
+    "lit": "Eu sou ontem para o médico estado.",
+    "note": "No pretérito perfeito, 'zijn' (ser/estar) forma o tempo com 'geweest' no fim da frase. Para 'ir a um lugar e voltar', os holandeses dizem 'ben ... geweest', não 'ben gegaan'. 🩺"
   }
 }

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "word": {
+    "nl": "het containerpark",
+    "art": "het",
+    "split": "container (caçamba) + park (parque)",
+    "pt": "ecoponto (centro municipal de reciclagem)",
+    "emoji": "♻️"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Ik", "r": "pron"},
+      {"t": "ben", "r": "verb"},
+      {"t": "gisteren", "r": "adv"},
+      {"t": "naar", "r": "prep"},
+      {"t": "de", "r": "art"},
+      {"t": "dokter", "r": "noun"},
+      {"t": "geweest", "r": "verb"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Eu", "r": "pron"},
+      {"t": "fui", "r": "verb"},
+      {"t": "ontem", "r": "adv"},
+      {"t": "ao", "r": "prep"},
+      {"t": "médico", "r": "noun"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Eu sou ontem para o médico estado.",
+    "note": "No pretérito perfeito, 'zijn' (ser/estar) forma o tempo com 'geweest' no fim da frase. Para 'ir a um lugar e voltar', os holandeses dizem 'ben ... geweest', não 'ben gegaan'. 🩺"
+  }
+}
