@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "word": {
+    "nl": "de zetel",
+    "art": "de",
+    "split": "zetel (assento, sofá em Flandres)",
+    "pt": "sofá",
+    "emoji": "🛋️"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Kan", "r": "verb"},
+      {"t": "ik", "r": "pron"},
+      {"t": "met", "r": "prep"},
+      {"t": "de", "r": "art"},
+      {"t": "kaart", "r": "noun"},
+      {"t": "betalen", "r": "verb"},
+      {"t": "?", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Posso", "r": "verb"},
+      {"t": "pagar", "r": "verb"},
+      {"t": "com", "r": "prep"},
+      {"t": "o", "r": "art"},
+      {"t": "cartão", "r": "noun"},
+      {"t": "?", "r": "punc"}
+    ],
+    "lit": "Posso eu com o cartão pagar?",
+    "note": "Em perguntas, o verbo vem primeiro ('Kan ik...') e o verbo principal 'betalen' vai para o fim da frase. 💳 Na Bélgica, 'met de kaart' (Bancontact) é muito comum."
+  }
+}
