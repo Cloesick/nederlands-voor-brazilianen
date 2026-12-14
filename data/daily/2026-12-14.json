@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "word": {
+    "nl": "de collega",
+    "art": "de",
+    "split": "collega (colega de trabalho)",
+    "pt": "colega de trabalho",
+    "emoji": "🧑‍💼"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Vergeet", "r": "verb"},
+      {"t": "je", "r": "pron"},
+      {"t": "jas", "r": "noun"},
+      {"t": "niet", "r": "neg"},
+      {"t": "!", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Não", "r": "neg"},
+      {"t": "esqueça", "r": "verb"},
+      {"t": "o", "r": "art"},
+      {"t": "seu", "r": "pron"},
+      {"t": "casaco", "r": "noun"},
+      {"t": "!", "r": "punc"}
+    ],
+    "lit": "Esqueça seu casaco não!",
+    "note": "No imperativo, o verbo vem primeiro e 'niet' fica no fim. 🧥 Muito útil no inverno flamengo, quando o tempo muda rápido."
+  }
+}

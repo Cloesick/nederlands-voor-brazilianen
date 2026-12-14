@@ -1,31 +1,29 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "word": {
-    "nl": "de zetel",
+    "nl": "de collega",
     "art": "de",
-    "split": "zetel (assento, sofá em Flandres)",
-    "pt": "sofá",
-    "emoji": "🛋️"
+    "split": "collega (colega de trabalho)",
+    "pt": "colega de trabalho",
+    "emoji": "🧑‍💼"
   },
   "phrase": {
     "nl": [
-      {"t": "Kan", "r": "verb"},
-      {"t": "ik", "r": "pron"},
-      {"t": "met", "r": "prep"},
-      {"t": "de", "r": "art"},
-      {"t": "kaart", "r": "noun"},
-      {"t": "betalen", "r": "verb"},
-      {"t": "?", "r": "punc"}
+      {"t": "Vergeet", "r": "verb"},
+      {"t": "je", "r": "pron"},
+      {"t": "jas", "r": "noun"},
+      {"t": "niet", "r": "neg"},
+      {"t": "!", "r": "punc"}
     ],
     "pt": [
-      {"t": "Posso", "r": "verb"},
-      {"t": "pagar", "r": "verb"},
-      {"t": "com", "r": "prep"},
+      {"t": "Não", "r": "neg"},
+      {"t": "esqueça", "r": "verb"},
       {"t": "o", "r": "art"},
-      {"t": "cartão", "r": "noun"},
-      {"t": "?", "r": "punc"}
+      {"t": "seu", "r": "pron"},
+      {"t": "casaco", "r": "noun"},
+      {"t": "!", "r": "punc"}
     ],
-    "lit": "Posso eu com o cartão pagar?",
-    "note": "Em perguntas, o verbo vem primeiro ('Kan ik...') e o verbo principal 'betalen' vai para o fim da frase. 💳 Na Bélgica, 'met de kaart' (Bancontact) é muito comum."
+    "lit": "Esqueça seu casaco não!",
+    "note": "No imperativo, o verbo vem primeiro e 'niet' fica no fim. 🧥 Muito útil no inverno flamengo, quando o tempo muda rápido."
   }
 }
