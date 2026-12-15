@@ -1,29 +1,34 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "word": {
-    "nl": "de collega",
+    "nl": "de mutualiteit",
     "art": "de",
-    "split": "collega (colega de trabalho)",
-    "pt": "colega de trabalho",
-    "emoji": "🧑‍💼"
+    "split": "mutualiteit (caixa de seguro saúde)",
+    "pt": "caixa de seguro saúde (plano público belga)",
+    "emoji": "🏥"
   },
   "phrase": {
     "nl": [
-      {"t": "Vergeet", "r": "verb"},
-      {"t": "je", "r": "pron"},
-      {"t": "jas", "r": "noun"},
-      {"t": "niet", "r": "neg"},
-      {"t": "!", "r": "punc"}
+      {"t": "Ik", "r": "pron"},
+      {"t": "moet", "r": "verb"},
+      {"t": "nog", "r": "adv"},
+      {"t": "even", "r": "adv"},
+      {"t": "naar", "r": "prep"},
+      {"t": "de", "r": "art"},
+      {"t": "bakker", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "Não", "r": "neg"},
-      {"t": "esqueça", "r": "verb"},
-      {"t": "o", "r": "art"},
-      {"t": "seu", "r": "pron"},
-      {"t": "casaco", "r": "noun"},
-      {"t": "!", "r": "punc"}
+      {"t": "Eu", "r": "pron"},
+      {"t": "preciso", "r": "verb"},
+      {"t": "ainda", "r": "adv"},
+      {"t": "rapidinho", "r": "adv"},
+      {"t": "ir", "r": "prep"},
+      {"t": "à", "r": "art"},
+      {"t": "padaria", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
-    "lit": "Esqueça seu casaco não!",
-    "note": "No imperativo, o verbo vem primeiro e 'niet' fica no fim. 🧥 Muito útil no inverno flamengo, quando o tempo muda rápido."
+    "lit": "Eu preciso ainda rapidinho para a padaria.",
+    "note": "Em holandês o verbo de movimento 'gaan' costuma ser omitido depois de 'moeten': 'naar' já basta. 🥖 'Even' suaviza o pedido e significa 'rapidinho'."
   }
 }
