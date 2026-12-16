@@ -1,34 +1,29 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "word": {
-    "nl": "de mutualiteit",
+    "nl": "de stoep",
     "art": "de",
-    "split": "mutualiteit (caixa de seguro saúde)",
-    "pt": "caixa de seguro saúde (plano público belga)",
-    "emoji": "🏥"
+    "split": "stoep (calçada)",
+    "pt": "calçada",
+    "emoji": "🚶"
   },
   "phrase": {
     "nl": [
-      {"t": "Ik", "r": "pron"},
-      {"t": "moet", "r": "verb"},
-      {"t": "nog", "r": "adv"},
-      {"t": "even", "r": "adv"},
-      {"t": "naar", "r": "prep"},
-      {"t": "de", "r": "art"},
-      {"t": "bakker", "r": "noun"},
+      {"t": "Het", "r": "pron"},
+      {"t": "is", "r": "verb"},
+      {"t": "hier", "r": "adv"},
+      {"t": "erg", "r": "adv"},
+      {"t": "glad", "r": "adj"},
       {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "Eu", "r": "pron"},
-      {"t": "preciso", "r": "verb"},
-      {"t": "ainda", "r": "adv"},
-      {"t": "rapidinho", "r": "adv"},
-      {"t": "ir", "r": "prep"},
-      {"t": "à", "r": "art"},
-      {"t": "padaria", "r": "noun"},
+      {"t": "Está", "r": "verb"},
+      {"t": "muito", "r": "adv"},
+      {"t": "escorregadio", "r": "adj"},
+      {"t": "aqui", "r": "adv"},
       {"t": ".", "r": "punc"}
     ],
-    "lit": "Eu preciso ainda rapidinho para a padaria.",
-    "note": "Em holandês o verbo de movimento 'gaan' costuma ser omitido depois de 'moeten': 'naar' já basta. 🥖 'Even' suaviza o pedido e significa 'rapidinho'."
+    "lit": "Isso é aqui muito escorregadio.",
+    "note": "❄️ Em dias de gelo ou chuva, 'glad' é o aviso clássico na Bélgica. Em holandês o sujeito 'het' é obrigatório; em português ele some."
   }
 }
