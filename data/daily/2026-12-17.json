@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "word": {
+    "nl": "het stopcontact",
+    "art": "het",
+    "split": "stop (plugue) + contact (contato)",
+    "pt": "tomada",
+    "emoji": "🔌"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Ik", "r": "pron"},
+      {"t": "heb", "r": "verb"},
+      {"t": "vandaag", "r": "adv"},
+      {"t": "geen", "r": "neg"},
+      {"t": "tijd", "r": "noun"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Eu", "r": "pron"},
+      {"t": "tenho", "r": "verb"},
+      {"t": "hoje", "r": "adv"},
+      {"t": "nenhum", "r": "neg"},
+      {"t": "tempo", "r": "noun"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Eu tenho hoje nenhum tempo.",
+    "note": "⏰ Com substantivos, o holandês nega com 'geen' (não 'niet'): 'geen tijd' = 'sem tempo'. Em português basta 'não tenho tempo'."
+  }
+}

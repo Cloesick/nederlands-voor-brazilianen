@@ -1,29 +1,30 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "word": {
-    "nl": "de stoep",
-    "art": "de",
-    "split": "stoep (calçada)",
-    "pt": "calçada",
-    "emoji": "🚶"
+    "nl": "het stopcontact",
+    "art": "het",
+    "split": "stop (plugue) + contact (contato)",
+    "pt": "tomada",
+    "emoji": "🔌"
   },
   "phrase": {
     "nl": [
-      {"t": "Het", "r": "pron"},
-      {"t": "is", "r": "verb"},
-      {"t": "hier", "r": "adv"},
-      {"t": "erg", "r": "adv"},
-      {"t": "glad", "r": "adj"},
+      {"t": "Ik", "r": "pron"},
+      {"t": "heb", "r": "verb"},
+      {"t": "vandaag", "r": "adv"},
+      {"t": "geen", "r": "neg"},
+      {"t": "tijd", "r": "noun"},
       {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "Está", "r": "verb"},
-      {"t": "muito", "r": "adv"},
-      {"t": "escorregadio", "r": "adj"},
-      {"t": "aqui", "r": "adv"},
+      {"t": "Eu", "r": "pron"},
+      {"t": "tenho", "r": "verb"},
+      {"t": "hoje", "r": "adv"},
+      {"t": "nenhum", "r": "neg"},
+      {"t": "tempo", "r": "noun"},
       {"t": ".", "r": "punc"}
     ],
-    "lit": "Isso é aqui muito escorregadio.",
-    "note": "❄️ Em dias de gelo ou chuva, 'glad' é o aviso clássico na Bélgica. Em holandês o sujeito 'het' é obrigatório; em português ele some."
+    "lit": "Eu tenho hoje nenhum tempo.",
+    "note": "⏰ Com substantivos, o holandês nega com 'geen' (não 'niet'): 'geen tijd' = 'sem tempo'. Em português basta 'não tenho tempo'."
   }
 }
