@@ -1,30 +1,28 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "word": {
-    "nl": "het stopcontact",
-    "art": "het",
-    "split": "stop (plugue) + contact (contato)",
-    "pt": "tomada",
-    "emoji": "🔌"
+    "nl": "de mist",
+    "art": "de",
+    "split": "mist (neblina)",
+    "pt": "neblina, nevoeiro",
+    "emoji": "🌫️"
   },
   "phrase": {
     "nl": [
-      {"t": "Ik", "r": "pron"},
-      {"t": "heb", "r": "verb"},
-      {"t": "vandaag", "r": "adv"},
-      {"t": "geen", "r": "neg"},
-      {"t": "tijd", "r": "noun"},
-      {"t": ".", "r": "punc"}
+      {"t": "Kunt", "r": "verb"},
+      {"t": "u", "r": "pron"},
+      {"t": "mij", "r": "pron"},
+      {"t": "helpen", "r": "verb"},
+      {"t": "?", "r": "punc"}
     ],
     "pt": [
-      {"t": "Eu", "r": "pron"},
-      {"t": "tenho", "r": "verb"},
-      {"t": "hoje", "r": "adv"},
-      {"t": "nenhum", "r": "neg"},
-      {"t": "tempo", "r": "noun"},
-      {"t": ".", "r": "punc"}
+      {"t": "Pode", "r": "verb"},
+      {"t": "o senhor", "r": "pron"},
+      {"t": "me", "r": "pron"},
+      {"t": "ajudar", "r": "verb"},
+      {"t": "?", "r": "punc"}
     ],
-    "lit": "Eu tenho hoje nenhum tempo.",
-    "note": "⏰ Com substantivos, o holandês nega com 'geen' (não 'niet'): 'geen tijd' = 'sem tempo'. Em português basta 'não tenho tempo'."
+    "lit": "Pode o senhor me ajudar?",
+    "note": "🙋 'U' é o tratamento formal, usado com desconhecidos, em lojas e repartições. Com amigos, use 'Kun je me helpen?'. O verbo 'kunnen' vai para o início na pergunta e o infinitivo 'helpen' fica no fim."
   }
 }

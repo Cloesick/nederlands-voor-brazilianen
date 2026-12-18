@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "word": {
+    "nl": "de mist",
+    "art": "de",
+    "split": "mist (neblina)",
+    "pt": "neblina, nevoeiro",
+    "emoji": "🌫️"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Kunt", "r": "verb"},
+      {"t": "u", "r": "pron"},
+      {"t": "mij", "r": "pron"},
+      {"t": "helpen", "r": "verb"},
+      {"t": "?", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Pode", "r": "verb"},
+      {"t": "o senhor", "r": "pron"},
+      {"t": "me", "r": "pron"},
+      {"t": "ajudar", "r": "verb"},
+      {"t": "?", "r": "punc"}
+    ],
+    "lit": "Pode o senhor me ajudar?",
+    "note": "🙋 'U' é o tratamento formal, usado com desconhecidos, em lojas e repartições. Com amigos, use 'Kun je me helpen?'. O verbo 'kunnen' vai para o início na pergunta e o infinitivo 'helpen' fica no fim."
+  }
+}
