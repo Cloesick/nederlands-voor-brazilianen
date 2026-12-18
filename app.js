@@ -577,7 +577,7 @@ function runExercises(body, L) {
     body.querySelector('.exwrap').appendChild(nav);
     if (ok) { score += firstTry ? 1 : 0.5; addXP(firstTry ? 10 : 4); }
   }
-  function lock() { body.querySelectorAll('.opt,.chip,.fill-input,#chk').forEach(x => x.disabled = true); }
+  function lock() { body.querySelectorAll('.opt,.chip,.fill-input,#chk,#undo,#clearall').forEach(x => x.disabled = true); }
 
   function show() {
     const ex = exs[i];
@@ -599,7 +599,8 @@ function runExercises(body, L) {
       <div class="built" id="built"></div>
       <div class="chips" id="chips">${shuffle(ex.tokens.map((t, k) => ({ t, k }))).map(o =>
         `<button class="chip" data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div>
-      <button class="btn small" id="undo">↩️ desfazer</button>`;
+      <button class="btn small" id="undo">↩️ desfazer</button>
+      <button class="btn small" id="clearall">🗑️ limpar tudo</button>`;
     if (ex.type === 'match') inner = `
       <p class="ex-q">🔗 Ligue os pares:</p>
       <div class="match-grid">
@@ -642,14 +643,22 @@ function runExercises(body, L) {
         if (picked.length === ex.tokens.length) {
           const made = picked.map(p => p.textContent).join(' ');
           const ok = [ex.answer, ...(ex.altAnswers || [])].some(a => norm(made) === norm(a));
-          lock();
-          ok ? feedback(true, ex.explain) : feedback(false, ex.explain, ex.answer);
+          if (ok) { lock(); feedback(true, ex.explain); }
+          else if (firstTry) {
+            firstTry = false; toast('🤏 Tente mais uma vez!');
+            clearAll();
+          } else { lock(); feedback(false, ex.explain, ex.answer); }
         }
       });
+      const clearAll = () => {
+        picked.splice(0).forEach(c => { c.disabled = false; });
+        $('#built').innerHTML = '';
+      };
       $('#undo').addEventListener('click', () => {
         const c = picked.pop(); if (c) c.disabled = false;
         $('#built').innerHTML = picked.map(p => `<span class="chip">${p.textContent}</span>`).join('');
       });
+      $('#clearall').addEventListener('click', clearAll);
     }
     if (ex.type === 'match') {
       let selL = null, doneCount = 0;
