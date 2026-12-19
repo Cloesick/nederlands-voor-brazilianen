@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "word": {
+    "nl": "de dienstencheque",
+    "art": "de",
+    "split": "diensten (serviços) + cheque (cheque)",
+    "pt": "vale para pagar serviços domésticos (faxina, por exemplo)",
+    "emoji": "🧹"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Wat", "r": "qw"},
+      {"t": "vind", "r": "verb"},
+      {"t": "je", "r": "pron"},
+      {"t": "ervan", "r": "adv"},
+      {"t": "?", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "O que", "r": "qw"},
+      {"t": "você", "r": "pron"},
+      {"t": "acha", "r": "verb"},
+      {"t": "disso", "r": "adv"},
+      {"t": "?", "r": "punc"}
+    ],
+    "lit": "O que acha você disso?",
+    "note": "💬 Para pedir opinião, o holandês usa 'vinden' (achar) e não 'denken'. 'Ervan' junta 'er' + 'van' e significa 'disso'."
+  }
+}
