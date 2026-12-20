@@ -1,28 +1,30 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "word": {
-    "nl": "de dienstencheque",
-    "art": "de",
-    "split": "diensten (serviços) + cheque (cheque)",
-    "pt": "vale para pagar serviços domésticos (faxina, por exemplo)",
-    "emoji": "🧹"
+    "nl": "het rondpunt",
+    "art": "het",
+    "split": "rond (redondo) + punt (ponto)",
+    "pt": "rotatória",
+    "emoji": "🚦"
   },
   "phrase": {
     "nl": [
-      {"t": "Wat", "r": "qw"},
-      {"t": "vind", "r": "verb"},
-      {"t": "je", "r": "pron"},
-      {"t": "ervan", "r": "adv"},
-      {"t": "?", "r": "punc"}
+      {"t": "Ik", "r": "pron"},
+      {"t": "heb", "r": "verb"},
+      {"t": "zin", "r": "noun"},
+      {"t": "in", "r": "prep"},
+      {"t": "friet", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
     "pt": [
-      {"t": "O que", "r": "qw"},
-      {"t": "você", "r": "pron"},
-      {"t": "acha", "r": "verb"},
-      {"t": "disso", "r": "adv"},
-      {"t": "?", "r": "punc"}
+      {"t": "Eu", "r": "pron"},
+      {"t": "estou com", "r": "verb"},
+      {"t": "vontade", "r": "noun"},
+      {"t": "de", "r": "prep"},
+      {"t": "batata frita", "r": "noun"},
+      {"t": ".", "r": "punc"}
     ],
-    "lit": "O que acha você disso?",
-    "note": "💬 Para pedir opinião, o holandês usa 'vinden' (achar) e não 'denken'. 'Ervan' junta 'er' + 'van' e significa 'disso'."
+    "lit": "Eu tenho vontade em batata frita.",
+    "note": "🍟 'Zin hebben in' + substantivo expressa vontade de algo. Em Flandres, 'friet' (sem 's') é a batata frita, quase uma religião."
   }
 }

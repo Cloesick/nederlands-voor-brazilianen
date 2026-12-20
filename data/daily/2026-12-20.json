@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "word": {
+    "nl": "het rondpunt",
+    "art": "het",
+    "split": "rond (redondo) + punt (ponto)",
+    "pt": "rotatória",
+    "emoji": "🚦"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Ik", "r": "pron"},
+      {"t": "heb", "r": "verb"},
+      {"t": "zin", "r": "noun"},
+      {"t": "in", "r": "prep"},
+      {"t": "friet", "r": "noun"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Eu", "r": "pron"},
+      {"t": "estou com", "r": "verb"},
+      {"t": "vontade", "r": "noun"},
+      {"t": "de", "r": "prep"},
+      {"t": "batata frita", "r": "noun"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Eu tenho vontade em batata frita.",
+    "note": "🍟 'Zin hebben in' + substantivo expressa vontade de algo. Em Flandres, 'friet' (sem 's') é a batata frita, quase uma religião."
+  }
+}
