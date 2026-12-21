@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "word": {
+    "nl": "de brievenbus",
+    "art": "de",
+    "split": "brieven (cartas) + bus (caixa)",
+    "pt": "caixa de correio",
+    "emoji": "📮"
+  },
+  "phrase": {
+    "nl": [
+      {"t": "Ik", "r": "pron"},
+      {"t": "kom", "r": "verb"},
+      {"t": "morgen", "r": "adv"},
+      {"t": "wat", "r": "adv"},
+      {"t": "later", "r": "adv"},
+      {"t": ".", "r": "punc"}
+    ],
+    "pt": [
+      {"t": "Eu", "r": "pron"},
+      {"t": "chego", "r": "verb"},
+      {"t": "amanhã", "r": "adv"},
+      {"t": "um pouco", "r": "adv"},
+      {"t": "mais tarde", "r": "adv"},
+      {"t": ".", "r": "punc"}
+    ],
+    "lit": "Eu venho amanhã um pouco mais tarde.",
+    "note": "⏰ 'Wat' antes de um comparativo suaviza a ideia: 'wat later' = 'um pouco mais tarde'. Muito útil para avisar no trabalho."
+  }
+}
