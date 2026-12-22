@@ -1,30 +1,74 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "word": {
-    "nl": "de brievenbus",
+    "nl": "de frigo",
     "art": "de",
-    "split": "brieven (cartas) + bus (caixa)",
-    "pt": "caixa de correio",
-    "emoji": "📮"
+    "split": "frigo (geladeira, do francês frigidaire)",
+    "pt": "geladeira",
+    "emoji": "🧊"
   },
   "phrase": {
     "nl": [
-      {"t": "Ik", "r": "pron"},
-      {"t": "kom", "r": "verb"},
-      {"t": "morgen", "r": "adv"},
-      {"t": "wat", "r": "adv"},
-      {"t": "later", "r": "adv"},
-      {"t": ".", "r": "punc"}
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "zit",
+        "r": "verb"
+      },
+      {
+        "t": "al",
+        "r": "adv"
+      },
+      {
+        "t": "een",
+        "r": "num"
+      },
+      {
+        "t": "uur",
+        "r": "noun"
+      },
+      {
+        "t": "vast",
+        "r": "part"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
     ],
     "pt": [
-      {"t": "Eu", "r": "pron"},
-      {"t": "chego", "r": "verb"},
-      {"t": "amanhã", "r": "adv"},
-      {"t": "um pouco", "r": "adv"},
-      {"t": "mais tarde", "r": "adv"},
-      {"t": ".", "r": "punc"}
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "estou",
+        "r": "verb"
+      },
+      {
+        "t": "já",
+        "r": "adv"
+      },
+      {
+        "t": "uma",
+        "r": "num"
+      },
+      {
+        "t": "hora",
+        "r": "noun"
+      },
+      {
+        "t": "preso",
+        "r": "part"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
     ],
-    "lit": "Eu venho amanhã um pouco mais tarde.",
-    "note": "⏰ 'Wat' antes de um comparativo suaviza a ideia: 'wat later' = 'um pouco mais tarde'. Muito útil para avisar no trabalho."
+    "lit": "Eu sento já uma hora preso.",
+    "note": "🚗 Em Flandres, 'zitten' substitui 'estar' em muitas frases: 'Ik zit vast' = 'estou preso'. Ótimo para avisar que vai se atrasar."
   }
 }
