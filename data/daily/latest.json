@@ -1,74 +1,58 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "word": {
-    "nl": "de frigo",
+    "nl": "de boterham",
     "art": "de",
-    "split": "frigo (geladeira, do francês frigidaire)",
-    "pt": "geladeira",
-    "emoji": "🧊"
+    "split": "boter (manteiga) + ham (presunto)",
+    "pt": "sanduíche de pão de forma, fatia de pão com recheio",
+    "emoji": "🥪"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Ik",
-        "r": "pron"
-      },
-      {
-        "t": "zit",
+        "t": "Heb",
         "r": "verb"
       },
       {
-        "t": "al",
-        "r": "adv"
+        "t": "je",
+        "r": "pron"
       },
       {
         "t": "een",
-        "r": "num"
+        "r": "art"
       },
       {
-        "t": "uur",
+        "t": "momentje",
         "r": "noun"
       },
       {
-        "t": "vast",
-        "r": "part"
-      },
-      {
-        "t": ".",
+        "t": "?",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Eu",
+        "t": "Você",
         "r": "pron"
       },
       {
-        "t": "estou",
+        "t": "tem",
         "r": "verb"
       },
       {
-        "t": "já",
-        "r": "adv"
+        "t": "um",
+        "r": "art"
       },
       {
-        "t": "uma",
-        "r": "num"
-      },
-      {
-        "t": "hora",
+        "t": "momentinho",
         "r": "noun"
       },
       {
-        "t": "preso",
-        "r": "part"
-      },
-      {
-        "t": ".",
+        "t": "?",
         "r": "punc"
       }
     ],
-    "lit": "Eu sento já uma hora preso.",
-    "note": "🚗 Em Flandres, 'zitten' substitui 'estar' em muitas frases: 'Ik zit vast' = 'estou preso'. Ótimo para avisar que vai se atrasar."
+    "lit": "Tem você um momentinho?",
+    "note": "⏱️ Ótima frase para abordar um colega no trabalho. O sufixo -je (momentje) é um diminutivo, muito usado em Flandres para soar mais gentil, como o nosso -inho."
   }
 }

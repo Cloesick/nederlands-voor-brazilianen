@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-23",
+  "word": {
+    "nl": "de boterham",
+    "art": "de",
+    "split": "boter (manteiga) + ham (presunto)",
+    "pt": "sanduíche de pão de forma, fatia de pão com recheio",
+    "emoji": "🥪"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Heb",
+        "r": "verb"
+      },
+      {
+        "t": "je",
+        "r": "pron"
+      },
+      {
+        "t": "een",
+        "r": "art"
+      },
+      {
+        "t": "momentje",
+        "r": "noun"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Você",
+        "r": "pron"
+      },
+      {
+        "t": "tem",
+        "r": "verb"
+      },
+      {
+        "t": "um",
+        "r": "art"
+      },
+      {
+        "t": "momentinho",
+        "r": "noun"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "lit": "Tem você um momentinho?",
+    "note": "⏱️ Ótima frase para abordar um colega no trabalho. O sufixo -je (momentje) é um diminutivo, muito usado em Flandres para soar mais gentil, como o nosso -inho."
+  }
+}
