@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-24",
+  "word": {
+    "nl": "de kerstmarkt",
+    "art": "de",
+    "split": "kerst (Natal) + markt (feira)",
+    "pt": "mercado de Natal",
+    "emoji": "🎄"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Waar",
+        "r": "qw"
+      },
+      {
+        "t": "kan",
+        "r": "verb"
+      },
+      {
+        "t": "ik",
+        "r": "pron"
+      },
+      {
+        "t": "een",
+        "r": "art"
+      },
+      {
+        "t": "kaartje",
+        "r": "noun"
+      },
+      {
+        "t": "kopen",
+        "r": "verb"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Onde",
+        "r": "qw"
+      },
+      {
+        "t": "posso",
+        "r": "verb"
+      },
+      {
+        "t": "eu",
+        "r": "pron"
+      },
+      {
+        "t": "um",
+        "r": "art"
+      },
+      {
+        "t": "ingresso",
+        "r": "noun"
+      },
+      {
+        "t": "comprar",
+        "r": "verb"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "lit": "Onde posso eu um ingressinho comprar?",
+    "note": "🎟️ Em holandês, o verbo no infinitivo (kopen) vai para o fim da frase, depois do objeto. Kaartje (bilhete, ingresso) também leva o diminutivo -je."
+  }
+}
