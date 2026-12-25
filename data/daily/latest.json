@@ -1,74 +1,74 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "word": {
-    "nl": "de kerstmarkt",
+    "nl": "de fietsenstalling",
     "art": "de",
-    "split": "kerst (Natal) + markt (feira)",
-    "pt": "mercado de Natal",
-    "emoji": "🎄"
+    "split": "fietsen (bicicletas) + stalling (guarda, estacionamento)",
+    "pt": "bicicletário",
+    "emoji": "🚲"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Waar",
-        "r": "qw"
+        "t": "Ik",
+        "r": "pron"
       },
       {
-        "t": "kan",
+        "t": "zou",
         "r": "verb"
       },
       {
-        "t": "ik",
-        "r": "pron"
+        "t": "graag",
+        "r": "adv"
       },
       {
         "t": "een",
         "r": "art"
       },
       {
-        "t": "kaartje",
+        "t": "afspraak",
         "r": "noun"
       },
       {
-        "t": "kopen",
+        "t": "maken",
         "r": "verb"
       },
       {
-        "t": "?",
+        "t": ".",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Onde",
-        "r": "qw"
+        "t": "Eu",
+        "r": "pron"
       },
       {
-        "t": "posso",
+        "t": "gostaria",
         "r": "verb"
       },
       {
-        "t": "eu",
-        "r": "pron"
+        "t": "muito",
+        "r": "adv"
+      },
+      {
+        "t": "de marcar",
+        "r": "verb"
       },
       {
         "t": "um",
         "r": "art"
       },
       {
-        "t": "ingresso",
+        "t": "horário",
         "r": "noun"
       },
       {
-        "t": "comprar",
-        "r": "verb"
-      },
-      {
-        "t": "?",
+        "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Onde posso eu um ingressinho comprar?",
-    "note": "🎟️ Em holandês, o verbo no infinitivo (kopen) vai para o fim da frase, depois do objeto. Kaartje (bilhete, ingresso) também leva o diminutivo -je."
+    "lit": "Eu ia com prazer um compromisso fazer.",
+    "note": "📅 Em holandês, se diz \"fazer\" (maken) uma afspraak, não \"marcar\". Zou graag é a forma educada de pedir algo, bem comum em consultórios e repartições na Flandres."
   }
 }

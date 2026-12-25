@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-25",
+  "word": {
+    "nl": "de fietsenstalling",
+    "art": "de",
+    "split": "fietsen (bicicletas) + stalling (guarda, estacionamento)",
+    "pt": "bicicletário",
+    "emoji": "🚲"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "zou",
+        "r": "verb"
+      },
+      {
+        "t": "graag",
+        "r": "adv"
+      },
+      {
+        "t": "een",
+        "r": "art"
+      },
+      {
+        "t": "afspraak",
+        "r": "noun"
+      },
+      {
+        "t": "maken",
+        "r": "verb"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "gostaria",
+        "r": "verb"
+      },
+      {
+        "t": "muito",
+        "r": "adv"
+      },
+      {
+        "t": "de marcar",
+        "r": "verb"
+      },
+      {
+        "t": "um",
+        "r": "art"
+      },
+      {
+        "t": "horário",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu ia com prazer um compromisso fazer.",
+    "note": "📅 Em holandês, se diz \"fazer\" (maken) uma afspraak, não \"marcar\". Zou graag é a forma educada de pedir algo, bem comum em consultórios e repartições na Flandres."
+  }
+}
