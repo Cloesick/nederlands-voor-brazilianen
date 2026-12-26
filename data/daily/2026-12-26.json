@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-26",
+  "word": {
+    "nl": "de vuilzak",
+    "art": "de",
+    "split": "vuil (sujo, lixo) + zak (saco)",
+    "pt": "saco de lixo (os sacos oficiais pagos da sua cidade)",
+    "emoji": "🗑️"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Weet",
+        "r": "verb"
+      },
+      {
+        "t": "je",
+        "r": "pron"
+      },
+      {
+        "t": "waar",
+        "r": "qw"
+      },
+      {
+        "t": "de",
+        "r": "art"
+      },
+      {
+        "t": "bushalte",
+        "r": "noun"
+      },
+      {
+        "t": "is",
+        "r": "verb"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Você",
+        "r": "pron"
+      },
+      {
+        "t": "sabe",
+        "r": "verb"
+      },
+      {
+        "t": "onde",
+        "r": "qw"
+      },
+      {
+        "t": "fica",
+        "r": "verb"
+      },
+      {
+        "t": "o",
+        "r": "art"
+      },
+      {
+        "t": "ponto de ônibus",
+        "r": "noun"
+      },
+      {
+        "t": "?",
+        "r": "punc"
+      }
+    ],
+    "lit": "Sabe você onde o ponto de ônibus é?",
+    "note": "🚌 Depois de waar, o verbo vai para o fim da frase: \"waar de bushalte is\". Na Flandres, o ponto de ônibus de De Lijn se chama bushalte."
+  }
+}

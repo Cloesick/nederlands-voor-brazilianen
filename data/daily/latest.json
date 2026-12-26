@@ -1,74 +1,74 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "word": {
-    "nl": "de fietsenstalling",
+    "nl": "de vuilzak",
     "art": "de",
-    "split": "fietsen (bicicletas) + stalling (guarda, estacionamento)",
-    "pt": "bicicletário",
-    "emoji": "🚲"
+    "split": "vuil (sujo, lixo) + zak (saco)",
+    "pt": "saco de lixo (os sacos oficiais pagos da sua cidade)",
+    "emoji": "🗑️"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Ik",
+        "t": "Weet",
+        "r": "verb"
+      },
+      {
+        "t": "je",
         "r": "pron"
       },
       {
-        "t": "zou",
-        "r": "verb"
+        "t": "waar",
+        "r": "qw"
       },
       {
-        "t": "graag",
-        "r": "adv"
-      },
-      {
-        "t": "een",
+        "t": "de",
         "r": "art"
       },
       {
-        "t": "afspraak",
+        "t": "bushalte",
         "r": "noun"
       },
       {
-        "t": "maken",
+        "t": "is",
         "r": "verb"
       },
       {
-        "t": ".",
+        "t": "?",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Eu",
+        "t": "Você",
         "r": "pron"
       },
       {
-        "t": "gostaria",
+        "t": "sabe",
         "r": "verb"
       },
       {
-        "t": "muito",
-        "r": "adv"
+        "t": "onde",
+        "r": "qw"
       },
       {
-        "t": "de marcar",
+        "t": "fica",
         "r": "verb"
       },
       {
-        "t": "um",
+        "t": "o",
         "r": "art"
       },
       {
-        "t": "horário",
+        "t": "ponto de ônibus",
         "r": "noun"
       },
       {
-        "t": ".",
+        "t": "?",
         "r": "punc"
       }
     ],
-    "lit": "Eu ia com prazer um compromisso fazer.",
-    "note": "📅 Em holandês, se diz \"fazer\" (maken) uma afspraak, não \"marcar\". Zou graag é a forma educada de pedir algo, bem comum em consultórios e repartições na Flandres."
+    "lit": "Sabe você onde o ponto de ônibus é?",
+    "note": "🚌 Depois de waar, o verbo vai para o fim da frase: \"waar de bushalte is\". Na Flandres, o ponto de ônibus de De Lijn se chama bushalte."
   }
 }
