@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "word": {
+    "nl": "het weerbericht",
+    "art": "het",
+    "split": "weer (tempo) + bericht (notícia)",
+    "pt": "previsão do tempo",
+    "emoji": "🌦️"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "mijn",
+        "r": "pron"
+      },
+      {
+        "t": "sleutels",
+        "r": "noun"
+      },
+      {
+        "t": "vergeten",
+        "r": "verb"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "esqueci",
+        "r": "verb"
+      },
+      {
+        "t": "minhas",
+        "r": "pron"
+      },
+      {
+        "t": "chaves",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu sou minhas chaves esquecido.",
+    "note": "🔑 Em neerlandês, vergeten usa o auxiliar zijn no passado: \"ik ben vergeten\", não \"ik heb\". Em Flandres, também se ouve muito \"Ik ben mijn sleutels kwijt\" para chaves perdidas."
+  }
+}

@@ -1,74 +1,62 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "word": {
-    "nl": "de vuilzak",
-    "art": "de",
-    "split": "vuil (sujo, lixo) + zak (saco)",
-    "pt": "saco de lixo (os sacos oficiais pagos da sua cidade)",
-    "emoji": "🗑️"
+    "nl": "het weerbericht",
+    "art": "het",
+    "split": "weer (tempo) + bericht (notícia)",
+    "pt": "previsão do tempo",
+    "emoji": "🌦️"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Weet",
-        "r": "verb"
-      },
-      {
-        "t": "je",
+        "t": "Ik",
         "r": "pron"
       },
       {
-        "t": "waar",
-        "r": "qw"
-      },
-      {
-        "t": "de",
-        "r": "art"
-      },
-      {
-        "t": "bushalte",
-        "r": "noun"
-      },
-      {
-        "t": "is",
+        "t": "ben",
         "r": "verb"
       },
       {
-        "t": "?",
+        "t": "mijn",
+        "r": "pron"
+      },
+      {
+        "t": "sleutels",
+        "r": "noun"
+      },
+      {
+        "t": "vergeten",
+        "r": "verb"
+      },
+      {
+        "t": ".",
         "r": "punc"
       }
     ],
     "pt": [
       {
-        "t": "Você",
+        "t": "Eu",
         "r": "pron"
       },
       {
-        "t": "sabe",
+        "t": "esqueci",
         "r": "verb"
       },
       {
-        "t": "onde",
-        "r": "qw"
+        "t": "minhas",
+        "r": "pron"
       },
       {
-        "t": "fica",
-        "r": "verb"
-      },
-      {
-        "t": "o",
-        "r": "art"
-      },
-      {
-        "t": "ponto de ônibus",
+        "t": "chaves",
         "r": "noun"
       },
       {
-        "t": "?",
+        "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Sabe você onde o ponto de ônibus é?",
-    "note": "🚌 Depois de waar, o verbo vai para o fim da frase: \"waar de bushalte is\". Na Flandres, o ponto de ônibus de De Lijn se chama bushalte."
+    "lit": "Eu sou minhas chaves esquecido.",
+    "note": "🔑 Em neerlandês, vergeten usa o auxiliar zijn no passado: \"ik ben vergeten\", não \"ik heb\". Em Flandres, também se ouve muito \"Ik ben mijn sleutels kwijt\" para chaves perdidas."
   }
 }
