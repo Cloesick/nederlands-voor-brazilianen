@@ -1,29 +1,33 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "word": {
-    "nl": "de schaatsbaan",
+    "nl": "de zetel",
     "art": "de",
-    "split": "schaats (patim) + baan (pista)",
-    "pt": "pista de patinação no gelo",
-    "emoji": "⛸️"
+    "split": "zetel (assento, sofá)",
+    "pt": "sofá",
+    "emoji": "🛋️"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Dat",
+        "t": "Ik",
         "r": "pron"
       },
       {
-        "t": "valt",
+        "t": "ben",
         "r": "verb"
       },
       {
-        "t": "best",
-        "r": "adv"
+        "t": "mijn",
+        "r": "pron"
       },
       {
-        "t": "mee",
-        "r": "part"
+        "t": "sleutels",
+        "r": "noun"
+      },
+      {
+        "t": "kwijt",
+        "r": "adv"
       },
       {
         "t": ".",
@@ -32,27 +36,31 @@
     ],
     "pt": [
       {
-        "t": "Isso",
+        "t": "Eu",
         "r": "pron"
       },
       {
-        "t": "não é",
+        "t": "estou",
         "r": "verb"
       },
       {
-        "t": "tão",
+        "t": "sem",
         "r": "adv"
       },
       {
-        "t": "ruim",
-        "r": "part"
+        "t": "minhas",
+        "r": "pron"
+      },
+      {
+        "t": "chaves",
+        "r": "noun"
       },
       {
         "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Isso cai bem junto.",
-    "note": "😌 \"Meevallen\" é um verbo separável: \"mee\" vai para o fim da frase. Os flamengos usam \"Dat valt best mee\" quando algo é melhor do que o esperado."
+    "lit": "Eu estou minhas chaves perdidas.",
+    "note": "🔑 \"Kwijt zijn\" significa ter perdido algo e não saber onde está. O objeto vem antes de \"kwijt\". Na Flandres, \"de zetel\" é o sofá, enquanto \"de bank\" é mais comum nos Países Baixos."
   }
 }

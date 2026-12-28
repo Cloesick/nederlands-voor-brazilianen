@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-28",
+  "word": {
+    "nl": "de zetel",
+    "art": "de",
+    "split": "zetel (assento, sofá)",
+    "pt": "sofá",
+    "emoji": "🛋️"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "mijn",
+        "r": "pron"
+      },
+      {
+        "t": "sleutels",
+        "r": "noun"
+      },
+      {
+        "t": "kwijt",
+        "r": "adv"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "estou",
+        "r": "verb"
+      },
+      {
+        "t": "sem",
+        "r": "adv"
+      },
+      {
+        "t": "minhas",
+        "r": "pron"
+      },
+      {
+        "t": "chaves",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu estou minhas chaves perdidas.",
+    "note": "🔑 \"Kwijt zijn\" significa ter perdido algo e não saber onde está. O objeto vem antes de \"kwijt\". Na Flandres, \"de zetel\" é o sofá, enquanto \"de bank\" é mais comum nos Países Baixos."
+  }
+}
