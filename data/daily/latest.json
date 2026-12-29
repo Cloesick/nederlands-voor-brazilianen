@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "word": {
-    "nl": "de zetel",
+    "nl": "de wasdroger",
     "art": "de",
-    "split": "zetel (assento, sofá)",
-    "pt": "sofá",
-    "emoji": "🛋️"
+    "split": "was (roupa suja) + droger (secador)",
+    "pt": "secadora de roupa",
+    "emoji": "🧺"
   },
   "phrase": {
     "nl": [
@@ -14,20 +14,24 @@
         "r": "pron"
       },
       {
-        "t": "ben",
+        "t": "drink",
         "r": "verb"
       },
       {
-        "t": "mijn",
-        "r": "pron"
+        "t": "liever",
+        "r": "adv"
       },
       {
-        "t": "sleutels",
+        "t": "koffie",
         "r": "noun"
       },
       {
-        "t": "kwijt",
-        "r": "adv"
+        "t": "dan",
+        "r": "conj"
+      },
+      {
+        "t": "thee",
+        "r": "noun"
       },
       {
         "t": ".",
@@ -40,19 +44,23 @@
         "r": "pron"
       },
       {
-        "t": "estou",
+        "t": "bebo",
         "r": "verb"
       },
       {
-        "t": "sem",
+        "t": "mais",
         "r": "adv"
       },
       {
-        "t": "minhas",
-        "r": "pron"
+        "t": "café",
+        "r": "noun"
       },
       {
-        "t": "chaves",
+        "t": "do que",
+        "r": "conj"
+      },
+      {
+        "t": "chá",
         "r": "noun"
       },
       {
@@ -60,7 +68,7 @@
         "r": "punc"
       }
     ],
-    "lit": "Eu estou minhas chaves perdidas.",
-    "note": "🔑 \"Kwijt zijn\" significa ter perdido algo e não saber onde está. O objeto vem antes de \"kwijt\". Na Flandres, \"de zetel\" é o sofá, enquanto \"de bank\" é mais comum nos Países Baixos."
+    "lit": "Eu bebo preferivelmente café do que chá.",
+    "note": "☕ \"Liever\" é o comparativo de \"graag\" e significa \"preferir\": \"Ik drink liever koffie\" = \"Prefiro beber café\". Para comparar, use \"dan\"."
   }
 }

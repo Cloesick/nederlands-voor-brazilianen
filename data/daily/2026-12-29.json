@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-29",
+  "word": {
+    "nl": "de wasdroger",
+    "art": "de",
+    "split": "was (roupa suja) + droger (secador)",
+    "pt": "secadora de roupa",
+    "emoji": "🧺"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "drink",
+        "r": "verb"
+      },
+      {
+        "t": "liever",
+        "r": "adv"
+      },
+      {
+        "t": "koffie",
+        "r": "noun"
+      },
+      {
+        "t": "dan",
+        "r": "conj"
+      },
+      {
+        "t": "thee",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "bebo",
+        "r": "verb"
+      },
+      {
+        "t": "mais",
+        "r": "adv"
+      },
+      {
+        "t": "café",
+        "r": "noun"
+      },
+      {
+        "t": "do que",
+        "r": "conj"
+      },
+      {
+        "t": "chá",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu bebo preferivelmente café do que chá.",
+    "note": "☕ \"Liever\" é o comparativo de \"graag\" e significa \"preferir\": \"Ik drink liever koffie\" = \"Prefiro beber café\". Para comparar, use \"dan\"."
+  }
+}
