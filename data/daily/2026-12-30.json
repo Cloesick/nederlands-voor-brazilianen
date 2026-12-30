@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-30",
+  "word": {
+    "nl": "de ijskrabber",
+    "art": "de",
+    "split": "ijs (gelo) + krabber (raspador)",
+    "pt": "raspador de gelo para o para-brisa do carro",
+    "emoji": "🧊"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "blij",
+        "r": "adj"
+      },
+      {
+        "t": "dat",
+        "r": "conj"
+      },
+      {
+        "t": "je",
+        "r": "pron"
+      },
+      {
+        "t": "er",
+        "r": "adv"
+      },
+      {
+        "t": "bent",
+        "r": "verb"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "estou",
+        "r": "verb"
+      },
+      {
+        "t": "feliz",
+        "r": "adj"
+      },
+      {
+        "t": "que",
+        "r": "conj"
+      },
+      {
+        "t": "você",
+        "r": "pron"
+      },
+      {
+        "t": "está",
+        "r": "verb"
+      },
+      {
+        "t": "aqui",
+        "r": "adv"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu sou feliz que você aí é.",
+    "note": "😊 Depois de \"dat\" (que), o verbo vai para o fim da oração: \"dat je er bent\". Em frases principais seria \"Je bent er\"."
+  }
+}

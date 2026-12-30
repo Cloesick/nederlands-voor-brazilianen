@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "word": {
-    "nl": "de wasdroger",
+    "nl": "de ijskrabber",
     "art": "de",
-    "split": "was (roupa suja) + droger (secador)",
-    "pt": "secadora de roupa",
-    "emoji": "🧺"
+    "split": "ijs (gelo) + krabber (raspador)",
+    "pt": "raspador de gelo para o para-brisa do carro",
+    "emoji": "🧊"
   },
   "phrase": {
     "nl": [
@@ -14,24 +14,28 @@
         "r": "pron"
       },
       {
-        "t": "drink",
+        "t": "ben",
         "r": "verb"
       },
       {
-        "t": "liever",
-        "r": "adv"
+        "t": "blij",
+        "r": "adj"
       },
       {
-        "t": "koffie",
-        "r": "noun"
-      },
-      {
-        "t": "dan",
+        "t": "dat",
         "r": "conj"
       },
       {
-        "t": "thee",
-        "r": "noun"
+        "t": "je",
+        "r": "pron"
+      },
+      {
+        "t": "er",
+        "r": "adv"
+      },
+      {
+        "t": "bent",
+        "r": "verb"
       },
       {
         "t": ".",
@@ -44,31 +48,35 @@
         "r": "pron"
       },
       {
-        "t": "bebo",
+        "t": "estou",
         "r": "verb"
       },
       {
-        "t": "mais",
-        "r": "adv"
+        "t": "feliz",
+        "r": "adj"
       },
       {
-        "t": "café",
-        "r": "noun"
-      },
-      {
-        "t": "do que",
+        "t": "que",
         "r": "conj"
       },
       {
-        "t": "chá",
-        "r": "noun"
+        "t": "você",
+        "r": "pron"
+      },
+      {
+        "t": "está",
+        "r": "verb"
+      },
+      {
+        "t": "aqui",
+        "r": "adv"
       },
       {
         "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Eu bebo preferivelmente café do que chá.",
-    "note": "☕ \"Liever\" é o comparativo de \"graag\" e significa \"preferir\": \"Ik drink liever koffie\" = \"Prefiro beber café\". Para comparar, use \"dan\"."
+    "lit": "Eu sou feliz que você aí é.",
+    "note": "😊 Depois de \"dat\" (que), o verbo vai para o fim da oração: \"dat je er bent\". Em frases principais seria \"Je bent er\"."
   }
 }
