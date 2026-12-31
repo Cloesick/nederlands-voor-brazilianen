@@ -326,7 +326,7 @@ function lessonProgress(id, exCount) {
 function tokHTML(tokens, phraseId, side) {
   return tokens.map((tk, i) =>
     `<span class="tok r-${esc(tk.r || 'x')}" data-p="${phraseId}" data-r="${esc(tk.r || 'x')}"
-      title="${esc((ROLES[tk.r] || ROLES.x).emoji + ' ' + (ROLES[tk.r] || ROLES.x).label)}">${esc(tk.t)}</span>`
+      ${side === 'nl' ? ' lang="nl"' : ''} title="${esc((ROLES[tk.r] || ROLES.x).emoji + ' ' + (ROLES[tk.r] || ROLES.x).label)}">${esc(tk.t)}</span>`
   ).join(' ');
 }
 function phraseHTML(ph, idx) {
@@ -518,7 +518,7 @@ function showTab(t, L) {
       <table class="vocab"><tr><th></th><th>palavra</th><th>quebra 🧩</th><th>português</th></tr>
       ${L.vocab.map(v => `<tr>
         <td>${v.art ? `<span class="pill art-${v.art}">${v.art}</span>` : ''}</td>
-        <td class="v-nl">${esc(v.nl)} ${hasTTS ? `<button class="speak-btn speak" data-say="${esc(v.nl)}">🔊</button>` : ''}</td>
+        <td class="v-nl" lang="nl">${esc(v.nl)} ${hasTTS ? `<button class="speak-btn speak" data-say="${esc(v.nl)}">🔊</button>` : ''}</td>
         <td class="v-split">${esc(v.split || '')}</td>
         <td>${v.emoji || ''} ${esc(v.pt)}</td></tr>`).join('')}</table>
       <div id="socialCard"></div>
@@ -590,7 +590,7 @@ function runExercises(body, L) {
       <p class="center"><button class="big-audio" id="play">▶️</button></p>
       <div class="options">${ex.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`;
     if (ex.type === 'fill') inner = `
-      <p class="ex-q">✍️ Complete: ${esc(ex.before)} <b>___</b> ${esc(ex.after || '')}</p>
+      <p class="ex-q">✍️ Complete: <span lang="nl">${esc(ex.before)} <b>___</b> ${esc(ex.after || '')}</span></p>
       ${ex.hint ? `<p class="muted">💭 dica: ${esc(ex.hint)}</p>` : ''}
       <p><input class="fill-input" id="fin" autocomplete="off" autocapitalize="off" placeholder="digite em neerlandês...">
       <button class="btn" id="chk">Verificar ✓</button></p>`;
@@ -598,13 +598,13 @@ function runExercises(body, L) {
       <p class="ex-q">🧱 Monte a frase: <span class="muted">"${esc(ex.pt)}"</span></p>
       <div class="built" id="built"></div>
       <div class="chips" id="chips">${shuffle(ex.tokens.map((t, k) => ({ t, k }))).map(o =>
-        `<button class="chip" data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div>
+        `<button class="chip" lang="nl" data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div>
       <button class="btn small" id="undo">↩️ desfazer</button>`;
     if (ex.type === 'match') inner = `
       <p class="ex-q">🔗 Ligue os pares:</p>
       <div class="match-grid">
         <div class="match-col" id="mleft">${shuffle(ex.pairs.map((p, k) => ({ t: p[0], k }))).map(o =>
-          `<button class="mitem" data-k="${o.k}">🇧🇪 ${esc(o.t)}</button>`).join('')}</div>
+          `<button class="mitem" data-k="${o.k}">🇧🇪 <span lang="nl">${esc(o.t)}</span></button>`).join('')}</div>
         <div class="match-col" id="mright">${shuffle(ex.pairs.map((p, k) => ({ t: p[1], k }))).map(o =>
           `<button class="mitem" data-k="${o.k}">🇧🇷 ${esc(o.t)}</button>`).join('')}</div>
       </div>`;
@@ -717,7 +717,7 @@ function runFlashcards(body, L, cards) {
       <div class="fc" id="fc"><div class="fc-inner">
         <div class="fc-face">
           ${c.art ? `<span class="pill art-${c.art}">${c.art}</span>` : ''}
-          <span class="fc-word">${esc(c.nl)}</span>
+          <span class="fc-word" lang="nl">${esc(c.nl)}</span>
           ${hasTTS ? `<button class="speak-btn" id="say" style="font-size:1.5rem">🔊</button>` : ''}
           <span class="muted">toque para virar 👆</span>
         </div>
@@ -847,7 +847,7 @@ async function renderWoordenboek(app) {
       ${words.length ? `<table class="vocab"><tr><th></th><th>palavra</th><th>quebra 🧩</th><th>português</th><th>lição</th></tr>
         ${words.map(v => `<tr>
           <td>${v.art ? `<span class="pill art-${v.art}">${v.art}</span>` : ''}</td>
-          <td class="v-nl">${esc(v.nl)} ${hasTTS ? `<button class="speak-btn dspeak" data-say="${esc(v.nl)}">🔊</button>` : ''}</td>
+          <td class="v-nl" lang="nl">${esc(v.nl)} ${hasTTS ? `<button class="speak-btn dspeak" data-say="${esc(v.nl)}">🔊</button>` : ''}</td>
           <td class="v-split">${esc(v.split || '')}</td>
           <td>${v.emoji || ''} ${esc(v.pt)}</td>
           <td>${v.from ? `<a href="#/les/${v.from}" title="ver lição">${v.fromEmoji || '📖'}</a>` : '📕'}</td></tr>`).join('')}</table>`
@@ -874,7 +874,7 @@ async function renderWoordenboek(app) {
 function vocabRow(v) {
   return `<tr>
     <td>${v.art ? `<span class="pill art-${v.art}">${v.art}</span>` : ''}</td>
-    <td class="v-nl">${esc(v.nl)} ${hasTTS ? `<button class="speak-btn vspeak" data-say="${esc(v.nl)}">🔊</button>` : ''}</td>
+    <td class="v-nl" lang="nl">${esc(v.nl)} ${hasTTS ? `<button class="speak-btn vspeak" data-say="${esc(v.nl)}">🔊</button>` : ''}</td>
     <td class="v-split">${esc(v.split || '')}</td>
     <td>${v.emoji ? v.emoji + ' ' : ''}${esc(clockify(v.pt))}</td></tr>`;
 }
@@ -986,7 +986,7 @@ async function renderBelgie(app) {
       ${s.intro ? `<p class="muted">${esc(s.intro)}</p>` : ''}
       <div class="fact-list">${(s.facts || []).map(f => `<div class="fact">
         <span class="fact-emoji">${f.emoji || '•'}</span>
-        <div>${f.nl ? `<b class="v-nl">${esc(f.nl)}</b> ${hasTTS && f.nl ? `<button class="speak-btn bspeak" data-say="${esc(f.nl)}">🔊</button>` : ''}${f.name ? `<b>${esc(f.name)}</b>` : ''}<br>` : ''}
+        <div>${f.nl ? `<b class="v-nl" lang="nl">${esc(f.nl)}</b> ${hasTTS && f.nl ? `<button class="speak-btn bspeak" data-say="${esc(f.nl)}">🔊</button>` : ''}${f.name ? `<b>${esc(f.name)}</b>` : ''}<br>` : ''}
         <span>${esc(f.pt || f.fact || '')}</span></div></div>`).join('')}</div>
       ${(s.vocab && s.vocab.length) ? `<h3 style="margin-top:16px">🧩 Vocabulário</h3>${vocabTableHTML(s.vocab)}` : ''}
     </div>`;
@@ -1063,7 +1063,7 @@ function renderMistakes(app) {
         <span class="muted">${m.lessonEmoji || ''} ${esc(m.lessonTitle || '')}</span>
         ${m.count > 1 ? `<span class="rep">🔺 ${m.count}x</span>` : ''}
         <button class="del-mistake" title="Já aprendi (+2⚡)" data-key="${esc(m.key)}">✓ aprendi</button></div>
-      <div class="mistake-body"><b class="v-nl">${esc(m.nl || m.answer || '')}</b>
+      <div class="mistake-body"><b class="v-nl" lang="nl">${esc(m.nl || m.answer || '')}</b>
         ${hasTTS && (m.nl || m.answer) ? `<button class="speak-btn mspeak" data-say="${esc(m.nl || m.answer)}">🔊</button>` : ''}
         <span class="muted"> — ${esc(clockify(m.pt || m.q || ''))}</span></div></div>`).join('')}</div>`;
   app.querySelectorAll('.mspeak').forEach(b => b.addEventListener('click', () => speak(b.dataset.say, b)));
@@ -1226,7 +1226,7 @@ function playSort(wrap, r, onWin) {
     <div class="drop-buckets">${r.buckets.map(b => `<div class="bucket" data-dropzone data-bucket="${esc(b.id)}">
       <div class="bucket-head">${b.emoji || '📦'} ${esc(b.label)}</div><div class="bucket-body"></div></div>`).join('')}</div>
     <div class="drag-pool">${shuffle(r.items).map((it, i) => `<span class="drag-chip" data-answer="${esc(it.bucket)}" data-i="${i}">
-      ${it.emoji || ''} <b>${esc(it.nl)}</b><small>${esc(it.pt)}</small></span>`).join('')}</div>
+      ${it.emoji || ''} <b lang="nl">${esc(it.nl)}</b><small>${esc(it.pt)}</small></span>`).join('')}</div>
     <p class="game-feedback" id="gfb"></p></div>`;
   wrap.querySelectorAll('.drag-chip').forEach(chip => makeDraggable(chip, (el, zone) => {
     const ok = zone.dataset.bucket === el.dataset.answer;
@@ -1253,7 +1253,7 @@ function playTimeline(wrap, r, onWin) {
     <h3>${esc(r.title)}</h3><p class="muted">${esc(r.instruction || 'Arraste os eventos para a ordem certa')}</p>
     <div class="timeline-track" data-dropzone></div>
     <div class="drag-pool">${shuffle(r.events).map((e, i) => `<span class="drag-chip wide" data-year="${e.year}" data-i="${i}">
-      ${e.emoji || '📅'} <b>${esc(e.nl)}</b><small>${esc(e.pt)}</small></span>`).join('')}</div>
+      ${e.emoji || '📅'} <b lang="nl">${esc(e.nl)}</b><small>${esc(e.pt)}</small></span>`).join('')}</div>
     <p class="game-feedback" id="gfb"></p></div>`;
   const track = wrap.querySelector('.timeline-track');
   wrap.querySelectorAll('.drag-chip').forEach(chip => makeDraggable(chip, (el, zone) => {
@@ -1285,7 +1285,7 @@ function playMatch(wrap, r, onWin) {
   wrap.innerHTML = `<div class="card">
     <h3>${esc(r.title)}</h3><p class="muted">${esc(r.instruction || 'Arraste cada termo para a descrição certa')}</p>
     <div class="match-columns">
-      <div class="drag-pool vertical">${shuffle(r.pairs.map((p, i) => ({ p, i }))).map(o => `<span class="drag-chip wide" data-i="${o.i}">${o.p.emoji || '🎯'} <b>${esc(o.p.nl)}</b></span>`).join('')}</div>
+      <div class="drag-pool vertical">${shuffle(r.pairs.map((p, i) => ({ p, i }))).map(o => `<span class="drag-chip wide" data-i="${o.i}">${o.p.emoji || '🎯'} <b lang="nl">${esc(o.p.nl)}</b></span>`).join('')}</div>
       <div class="drop-targets">${shuffle(r.pairs.map((p, i) => ({ p, i }))).map(o => `<div class="target-desc" data-dropzone data-i="${o.i}">${esc(o.p.pt)}</div>`).join('')}</div>
     </div>
     <p class="game-feedback" id="gfb"></p></div>`;
@@ -1312,7 +1312,7 @@ function playBuild(wrap, r, onWin) {
   wrap.innerHTML = `<div class="card">
     <h3>🧱 ${esc(r.title)}</h3><p class="muted">tradução: <i>${esc(r.pt)}</i></p>
     <div class="built-sentence" data-dropzone></div>
-    <div class="drag-pool">${shuffle(r.tokens.map((t, i) => ({ t, i }))).map(o => `<span class="drag-chip" data-i="${o.i}">${esc(o.t)}</span>`).join('')}</div>
+    <div class="drag-pool">${shuffle(r.tokens.map((t, i) => ({ t, i }))).map(o => `<span class="drag-chip" lang="nl" data-i="${o.i}">${esc(o.t)}</span>`).join('')}</div>
     <div style="display:flex;gap:8px"><button class="btn small" id="resetB">↩️ desfazer tudo</button></div>
     <p class="game-feedback" id="gfb"></p></div>`;
   const zone = wrap.querySelector('.built-sentence');
@@ -1632,7 +1632,7 @@ async function dailyWidgetHTML() {
     <div class="daily-head">📅 <b>Hoje · Hoje (${esc(d.date || '')})</b></div>
     <div class="daily-word">
       <span class="daily-em">${d.word.emoji || '🔤'}</span>
-      <div><b class="v-nl">${d.word.art ? `<span class="pill art-${d.word.art}">${d.word.art}</span> ` : ''}${esc(d.word.nl)}</b>
+      <div><b class="v-nl" lang="nl">${d.word.art ? `<span class="pill art-${d.word.art}">${d.word.art}</span> ` : ''}${esc(d.word.nl)}</b>
         ${hasTTS ? `<button class="speak-btn dspeak" data-say="${esc(d.word.nl)}">🔊</button>` : ''}
         <br><small class="muted">${esc(d.word.pt)}${d.word.split ? ' · 🧩 ' + esc(d.word.split) : ''}</small></div>
     </div>
