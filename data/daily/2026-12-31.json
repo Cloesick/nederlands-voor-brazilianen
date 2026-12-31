@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-31",
+  "word": {
+    "nl": "het vuurwerk",
+    "art": "het",
+    "split": "vuur (fogo) + werk (obra)",
+    "pt": "fogos de artifício",
+    "emoji": "🎆"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Ik",
+        "r": "pron"
+      },
+      {
+        "t": "wens",
+        "r": "verb"
+      },
+      {
+        "t": "je",
+        "r": "pron"
+      },
+      {
+        "t": "een",
+        "r": "art"
+      },
+      {
+        "t": "gelukkig",
+        "r": "adj"
+      },
+      {
+        "t": "nieuwjaar",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Eu",
+        "r": "pron"
+      },
+      {
+        "t": "desejo",
+        "r": "verb"
+      },
+      {
+        "t": "a você",
+        "r": "pron"
+      },
+      {
+        "t": "um",
+        "r": "art"
+      },
+      {
+        "t": "feliz",
+        "r": "adj"
+      },
+      {
+        "t": "ano novo",
+        "r": "noun"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Eu desejo a você um feliz ano novo.",
+    "note": "🎉 Na Bélgica, \"Gelukkig nieuwjaar!\" se diz até meados de janeiro, e muita gente também dá três beijinhos no rosto na virada."
+  }
+}

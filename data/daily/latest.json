@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "word": {
-    "nl": "de ijskrabber",
-    "art": "de",
-    "split": "ijs (gelo) + krabber (raspador)",
-    "pt": "raspador de gelo para o para-brisa do carro",
-    "emoji": "🧊"
+    "nl": "het vuurwerk",
+    "art": "het",
+    "split": "vuur (fogo) + werk (obra)",
+    "pt": "fogos de artifício",
+    "emoji": "🎆"
   },
   "phrase": {
     "nl": [
@@ -14,28 +14,24 @@
         "r": "pron"
       },
       {
-        "t": "ben",
+        "t": "wens",
         "r": "verb"
-      },
-      {
-        "t": "blij",
-        "r": "adj"
-      },
-      {
-        "t": "dat",
-        "r": "conj"
       },
       {
         "t": "je",
         "r": "pron"
       },
       {
-        "t": "er",
-        "r": "adv"
+        "t": "een",
+        "r": "art"
       },
       {
-        "t": "bent",
-        "r": "verb"
+        "t": "gelukkig",
+        "r": "adj"
+      },
+      {
+        "t": "nieuwjaar",
+        "r": "noun"
       },
       {
         "t": ".",
@@ -48,35 +44,31 @@
         "r": "pron"
       },
       {
-        "t": "estou",
+        "t": "desejo",
         "r": "verb"
+      },
+      {
+        "t": "a você",
+        "r": "pron"
+      },
+      {
+        "t": "um",
+        "r": "art"
       },
       {
         "t": "feliz",
         "r": "adj"
       },
       {
-        "t": "que",
-        "r": "conj"
-      },
-      {
-        "t": "você",
-        "r": "pron"
-      },
-      {
-        "t": "está",
-        "r": "verb"
-      },
-      {
-        "t": "aqui",
-        "r": "adv"
+        "t": "ano novo",
+        "r": "noun"
       },
       {
         "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Eu sou feliz que você aí é.",
-    "note": "😊 Depois de \"dat\" (que), o verbo vai para o fim da oração: \"dat je er bent\". Em frases principais seria \"Je bent er\"."
+    "lit": "Eu desejo a você um feliz ano novo.",
+    "note": "🎉 Na Bélgica, \"Gelukkig nieuwjaar!\" se diz até meados de janeiro, e muita gente também dá três beijinhos no rosto na virada."
   }
 }
