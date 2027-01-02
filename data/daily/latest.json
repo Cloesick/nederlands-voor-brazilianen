@@ -1,37 +1,45 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "word": {
-    "nl": "het vuurwerk",
-    "art": "het",
-    "split": "vuur (fogo) + werk (obra)",
-    "pt": "fogos de artifício",
-    "emoji": "🎆"
+    "nl": "de verwarming",
+    "art": "de",
+    "split": "ver (para) + warming (aquecimento)",
+    "pt": "aquecimento (calefação)",
+    "emoji": "🔥"
   },
   "phrase": {
     "nl": [
       {
-        "t": "Ik",
+        "t": "Het",
         "r": "pron"
       },
       {
-        "t": "wens",
+        "t": "spijt",
         "r": "verb"
       },
       {
-        "t": "je",
+        "t": "me",
         "r": "pron"
       },
       {
-        "t": "een",
-        "r": "art"
+        "t": ",",
+        "r": "punc"
       },
       {
-        "t": "gelukkig",
+        "t": "ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "te",
+        "r": "part"
+      },
+      {
+        "t": "laat",
         "r": "adj"
-      },
-      {
-        "t": "nieuwjaar",
-        "r": "noun"
       },
       {
         "t": ".",
@@ -40,35 +48,39 @@
     ],
     "pt": [
       {
-        "t": "Eu",
-        "r": "pron"
-      },
-      {
-        "t": "desejo",
+        "t": "Sinto",
         "r": "verb"
       },
       {
-        "t": "a você",
+        "t": "muito",
+        "r": "adv"
+      },
+      {
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "eu",
         "r": "pron"
       },
       {
-        "t": "um",
-        "r": "art"
+        "t": "estou",
+        "r": "verb"
       },
       {
-        "t": "feliz",
+        "t": "muito",
+        "r": "adv"
+      },
+      {
+        "t": "atrasado",
         "r": "adj"
-      },
-      {
-        "t": "ano novo",
-        "r": "noun"
       },
       {
         "t": ".",
         "r": "punc"
       }
     ],
-    "lit": "Eu desejo a você um feliz ano novo.",
-    "note": "🎉 Na Bélgica, \"Gelukkig nieuwjaar!\" se diz até meados de janeiro, e muita gente também dá três beijinhos no rosto na virada."
+    "lit": "Isso lamenta a mim, eu estou tarde demais.",
+    "note": "⏰ \"Het spijt me\" é um jeito educado de pedir desculpas. \"Te laat\" significa \"tarde demais\" ou \"atrasado\". Na Bélgica, avisar o atraso por mensagem é bem visto."
   }
 }

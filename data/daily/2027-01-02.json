@@ -1,0 +1,86 @@
+{
+  "date": "2027-01-02",
+  "word": {
+    "nl": "de verwarming",
+    "art": "de",
+    "split": "ver (para) + warming (aquecimento)",
+    "pt": "aquecimento (calefação)",
+    "emoji": "🔥"
+  },
+  "phrase": {
+    "nl": [
+      {
+        "t": "Het",
+        "r": "pron"
+      },
+      {
+        "t": "spijt",
+        "r": "verb"
+      },
+      {
+        "t": "me",
+        "r": "pron"
+      },
+      {
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "ik",
+        "r": "pron"
+      },
+      {
+        "t": "ben",
+        "r": "verb"
+      },
+      {
+        "t": "te",
+        "r": "part"
+      },
+      {
+        "t": "laat",
+        "r": "adj"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "pt": [
+      {
+        "t": "Sinto",
+        "r": "verb"
+      },
+      {
+        "t": "muito",
+        "r": "adv"
+      },
+      {
+        "t": ",",
+        "r": "punc"
+      },
+      {
+        "t": "eu",
+        "r": "pron"
+      },
+      {
+        "t": "estou",
+        "r": "verb"
+      },
+      {
+        "t": "muito",
+        "r": "adv"
+      },
+      {
+        "t": "atrasado",
+        "r": "adj"
+      },
+      {
+        "t": ".",
+        "r": "punc"
+      }
+    ],
+    "lit": "Isso lamenta a mim, eu estou tarde demais.",
+    "note": "⏰ \"Het spijt me\" é um jeito educado de pedir desculpas. \"Te laat\" significa \"tarde demais\" ou \"atrasado\". Na Bélgica, avisar o atraso por mensagem é bem visto."
+  }
+}
